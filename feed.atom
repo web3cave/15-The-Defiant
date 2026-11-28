@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-28T14:39:50.110Z</id>
+    <id>urn:2026-11-28T21:55:53.457Z</id>
     <title>web3::cave</title>
-    <updated>2026-11-28T14:39:50.110Z</updated>
+    <updated>2026-11-28T21:55:53.457Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[World Liberty Says It Lowered WLFI Liquidation Price]]></title>
+        <id>https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price</id>
+        <link href="https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price"/>
+        <updated>2026-11-28T20:39:17.000Z</updated>
+        <summary type="html"><![CDATA[Onchain records show two debt repayments on Dolomite. The Trump-linked project says the price at which its WLFI collateral can be liquidated fell from above $0.02 to about $0.0063.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[World Liberty Says Binance Closed WLFI Futures Bets]]></title>
         <id>https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets</id>
@@ -991,16 +1001,6 @@
         <link href="https://thedefiant.io/frontier/markets/coreweave-banks-plan-4-5-billion-meta-tied-loan-sale"/>
         <updated>2026-11-25T17:49:55.000Z</updated>
         <summary type="html"><![CDATA[Bloomberg says the pending financing would pay for GPUs at a Georgia data center, with the debt repaid gradually over the loan's life.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Braiins Says Attacker Hijacked Hashrate at 1,000+ Sites]]></title>
-        <id>https://thedefiant.io/news/security/braiins-says-attacker-hijacked-hashrate-at-1-000-sites</id>
-        <link href="https://thedefiant.io/news/security/braiins-says-attacker-hijacked-hashrate-at-1-000-sites"/>
-        <updated>2026-11-25T17:36:45.000Z</updated>
-        <summary type="html"><![CDATA[The pool operator says unencrypted connections let an impostor divert miners' work, and urges operators to secure primary and backup pool links.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
