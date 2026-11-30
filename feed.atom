@@ -1,10 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-30T01:40:35.731Z</id>
+    <id>urn:2026-11-30T10:43:47.186Z</id>
     <title>web3::cave</title>
-    <updated>2026-11-30T01:40:35.732Z</updated>
+    <updated>2026-11-30T10:43:47.186Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[598.5 BTC From Liquid’s September Hack Moves Again]]></title>
+        <id>https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again</id>
+        <link href="https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again"/>
+        <updated>2026-11-30T07:49:27.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin records trace the funds to the address that kept them after 3,400 BTC was returned. The largest transfer, 578.5 BTC, remains unspent.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chainlink Set to End CCIP Support for 11 Blockchains]]></title>
+        <id>https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains</id>
+        <link href="https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains"/>
+        <updated>2026-11-30T06:42:03.000Z</updated>
+        <summary type="html"><![CDATA[The Nov. 30 cutoff affects token transfers and messages in both directions for networks including Core, Abstract and Zora. It does not shut down the chains themselves.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank of Japan’s Ueda Signals Possible December Rate Hike]]></title>
+        <id>https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike</id>
+        <link href="https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike"/>
+        <updated>2026-11-30T05:42:57.000Z</updated>
+        <summary type="html"><![CDATA[The Bank of Japan’s policy rate is around 1.25%. A hike could make yen-funded trades more expensive, with potential spillovers into crypto.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%]]></title>
+        <id>https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43</id>
+        <link href="https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43"/>
+        <updated>2026-11-30T03:28:43.000Z</updated>
+        <summary type="html"><![CDATA[The Bitcoin sidechain’s explorer showed 2,443.55 BTC in reserves after the withdrawals, just above the 2,443.28 L-BTC in circulation.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[South Korea’s Upbit and Bithumb Set to Delist BLUR]]></title>
+        <id>https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur</id>
+        <link href="https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur"/>
+        <updated>2026-11-30T02:41:18.000Z</updated>
+        <summary type="html"><![CDATA[The two exchanges will cancel open orders when trading stops, but plan to keep standard BLUR withdrawals available until late December.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sakana AI Sets Up Defense and Intelligence Subsidiary]]></title>
+        <id>https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary</id>
+        <link href="https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary"/>
+        <updated>2026-11-30T02:11:13.000Z</updated>
+        <summary type="html"><![CDATA[The Tokyo-based AI developer already works with Japan’s Ministry of Defense and says the new unit will help it handle classified information.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000]]></title>
         <id>https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000</id>
@@ -941,66 +1001,6 @@
         <link href="https://thedefiant.io/news/defi/pump-fun-plans-block0-fee-on-new-launches-from-dec-4"/>
         <updated>2026-11-25T22:43:35.000Z</updated>
         <summary type="html"><![CDATA[Each coin's creator wallet will be exempt, but other wallets would pay even if the creator controls them. The fee rate remains unannounced.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Convex TVL Falls 33%, More Than Twice Curve's Decline]]></title>
-        <id>https://thedefiant.io/news/defi/convex-tvl-falls-33-more-than-twice-curve-s-decline</id>
-        <link href="https://thedefiant.io/news/defi/convex-tvl-falls-33-more-than-twice-curve-s-decline"/>
-        <updated>2026-11-25T22:13:33.000Z</updated>
-        <summary type="html"><![CDATA[DefiLlama's daily snapshots show a $188 million contraction over 30 days. The change in dollar value is not a measure of withdrawals.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aaronson Qualifies Unverified AI Factoring Rumors]]></title>
-        <id>https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors</id>
-        <link href="https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors"/>
-        <updated>2026-11-25T22:06:15.000Z</updated>
-        <summary type="html"><![CDATA[Ledger's CTO doubts a complete cryptographic break. As of Nov. 25, The Defiant found no public confirmation of a polynomial-time factoring algorithm at either AI lab.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Tests Private Inference With Select Customers]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-tests-private-inference-with-select-customers</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-tests-private-inference-with-select-customers"/>
-        <updated>2026-11-25T21:42:02.000Z</updated>
-        <summary type="html"><![CDATA[The API preview promises confidential computing and verifiable controls. NEAR AI's founder argues that checking the computing environment is only part of the trust question.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Neuralink Says FDA Approved Pivotal Brain-Implant Trial]]></title>
-        <id>https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial</id>
-        <link href="https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial"/>
-        <updated>2026-11-25T21:15:03.000Z</updated>
-        <summary type="html"><![CDATA[The LINK study is recruiting adults with ALS in the US to test digital-device control. The N1 implant remains investigational.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Venice Token Gains 33% While Bitcoin and TAO Retreat]]></title>
-        <id>https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat</id>
-        <link href="https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat"/>
-        <updated>2026-11-25T21:14:30.000Z</updated>
-        <summary type="html"><![CDATA[Founder Erik Voorhees says Venice's annualized revenue has passed $200 million as the AI platform adds two ways to burn VVV.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sky’s Rune Pursues stUSDS Deal as Withdrawal Squeeze Persists]]></title>
-        <id>https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists</id>
-        <link href="https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists"/>
-        <updated>2026-11-25T20:06:17.000Z</updated>
-        <summary type="html"><![CDATA[The Sky co-founder previously said he owed about 77 million USDS and was exploring direct SKY sales to institutional investors to fund repayment.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>

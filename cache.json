@@ -6,6 +6,66 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again",
+          "author": "The Defiant",
+          "description": "Bitcoin records trace the funds to the address that kept them after 3,400 BTC was returned. The largest transfer, 578.5 BTC, remains unspent.",
+          "link": "https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again",
+          "publishedOn": "2026-11-30T07:49:27.000Z",
+          "wordCount": null,
+          "title": "598.5 BTC From Liquid’s September Hack Moves Again",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains",
+          "author": "The Defiant",
+          "description": "The Nov. 30 cutoff affects token transfers and messages in both directions for networks including Core, Abstract and Zora. It does not shut down the chains themselves.",
+          "link": "https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains",
+          "publishedOn": "2026-11-30T06:42:03.000Z",
+          "wordCount": null,
+          "title": "Chainlink Set to End CCIP Support for 11 Blockchains",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
+          "author": "The Defiant",
+          "description": "The Bank of Japan’s policy rate is around 1.25%. A hike could make yen-funded trades more expensive, with potential spillovers into crypto.",
+          "link": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
+          "publishedOn": "2026-11-30T05:42:57.000Z",
+          "wordCount": null,
+          "title": "Bank of Japan’s Ueda Signals Possible December Rate Hike",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
+          "author": "The Defiant",
+          "description": "The Bitcoin sidechain’s explorer showed 2,443.55 BTC in reserves after the withdrawals, just above the 2,443.28 L-BTC in circulation.",
+          "link": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
+          "publishedOn": "2026-11-30T03:28:43.000Z",
+          "wordCount": null,
+          "title": "Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
+          "author": "The Defiant",
+          "description": "The two exchanges will cancel open orders when trading stops, but plan to keep standard BLUR withdrawals available until late December.",
+          "link": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
+          "publishedOn": "2026-11-30T02:41:18.000Z",
+          "wordCount": null,
+          "title": "South Korea’s Upbit and Bithumb Set to Delist BLUR",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+          "author": "The Defiant",
+          "description": "The Tokyo-based AI developer already works with Japan’s Ministry of Defense and says the new unit will help it handle classified information.",
+          "link": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+          "publishedOn": "2026-11-30T02:11:13.000Z",
+          "wordCount": null,
+          "title": "Sakana AI Sets Up Defense and Intelligence Subsidiary",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
           "author": "The Defiant",
           "description": "Bitcoin fell 30.7% from its Oct. 4 close on Coinbase. Only a nine-week slide in 2022 lasted longer in Bitfinex data going back to 2014.",
@@ -943,66 +1003,6 @@
           "publishedOn": "2026-11-25T22:43:35.000Z",
           "wordCount": null,
           "title": "Pump.fun Plans 'Block0' Fee on New Launches From Dec. 4",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/convex-tvl-falls-33-more-than-twice-curve-s-decline",
-          "author": "The Defiant",
-          "description": "DefiLlama's daily snapshots show a $188 million contraction over 30 days. The change in dollar value is not a measure of withdrawals.",
-          "link": "https://thedefiant.io/news/defi/convex-tvl-falls-33-more-than-twice-curve-s-decline",
-          "publishedOn": "2026-11-25T22:13:33.000Z",
-          "wordCount": null,
-          "title": "Convex TVL Falls 33%, More Than Twice Curve's Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors",
-          "author": "The Defiant",
-          "description": "Ledger's CTO doubts a complete cryptographic break. As of Nov. 25, The Defiant found no public confirmation of a polynomial-time factoring algorithm at either AI lab.",
-          "link": "https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors",
-          "publishedOn": "2026-11-25T22:06:15.000Z",
-          "wordCount": null,
-          "title": "Aaronson Qualifies Unverified AI Factoring Rumors",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openai-tests-private-inference-with-select-customers",
-          "author": "The Defiant",
-          "description": "The API preview promises confidential computing and verifiable controls. NEAR AI's founder argues that checking the computing environment is only part of the trust question.",
-          "link": "https://thedefiant.io/frontier/ai/openai-tests-private-inference-with-select-customers",
-          "publishedOn": "2026-11-25T21:42:02.000Z",
-          "wordCount": null,
-          "title": "OpenAI Tests Private Inference With Select Customers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial",
-          "author": "The Defiant",
-          "description": "The LINK study is recruiting adults with ALS in the US to test digital-device control. The N1 implant remains investigational.",
-          "link": "https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial",
-          "publishedOn": "2026-11-25T21:15:03.000Z",
-          "wordCount": null,
-          "title": "Neuralink Says FDA Approved Pivotal Brain-Implant Trial",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat",
-          "author": "The Defiant",
-          "description": "Founder Erik Voorhees says Venice's annualized revenue has passed $200 million as the AI platform adds two ways to burn VVV.",
-          "link": "https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat",
-          "publishedOn": "2026-11-25T21:14:30.000Z",
-          "wordCount": null,
-          "title": "Venice Token Gains 33% While Bitcoin and TAO Retreat",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists",
-          "author": "The Defiant",
-          "description": "The Sky co-founder previously said he owed about 77 million USDS and was exploring direct SKY sales to institutional investors to fund repayment.",
-          "link": "https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists",
-          "publishedOn": "2026-11-25T20:06:17.000Z",
-          "wordCount": null,
-          "title": "Sky’s Rune Pursues stUSDS Deal as Withdrawal Squeeze Persists",
           "imageUrl": null
         }
       ]
