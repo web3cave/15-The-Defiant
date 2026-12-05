@@ -1,10 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-05T17:34:26.548Z</id>
+    <id>urn:2026-12-05T23:32:43.917Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-05T17:34:26.548Z</updated>
+    <updated>2026-12-05T23:32:43.917Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide]]></title>
+        <id>https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide</id>
+        <link href="https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide"/>
+        <updated>2026-12-05T22:03:52.000Z</updated>
+        <summary type="html"><![CDATA[The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on X.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Algorand Extends Rally to 71% in a Week as Bitcoin Sinks]]></title>
+        <id>https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks</id>
+        <link href="https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks"/>
+        <updated>2026-12-05T21:24:19.000Z</updated>
+        <summary type="html"><![CDATA[ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare Moves Its Post-Quantum Target Up to 2027]]></title>
+        <id>https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027</id>
+        <link href="https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027"/>
+        <updated>2026-12-05T20:01:26.000Z</updated>
+        <summary type="html"><![CDATA[CEO Matthew Prince expects Cloudflare’s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a website’s identity.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says"/>
+        <updated>2026-12-05T19:54:52.000Z</updated>
+        <summary type="html"><![CDATA[The blockchain analytics firm again put Thursday’s losses at about $4 billion, bringing its two-day tally to roughly $9 billion.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MI6 Chief Warns of AI Risks to Infrastructure and Cryptography]]></title>
+        <id>https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography</id>
+        <link href="https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography"/>
+        <updated>2026-12-05T18:58:16.000Z</updated>
+        <summary type="html"><![CDATA[Blaise Metreweli urged businesses and individuals to follow cybersecurity guidance. Her advice to ‘stock up on the basics’ came in a separate appeal for emergency preparedness.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Matt Huang Urges Bitcoin to Plan Post-Quantum Shift]]></title>
+        <id>https://thedefiant.io/news/security/matt-huang-urges-bitcoin-to-plan-post-quantum-shift</id>
+        <link href="https://thedefiant.io/news/security/matt-huang-urges-bitcoin-to-plan-post-quantum-shift"/>
+        <updated>2026-12-05T18:12:23.000Z</updated>
+        <summary type="html"><![CDATA[Huang says the theoretical attacks span multiple elliptic curves. OpenAI, Anthropic and US agencies haven’t named the affected algorithms.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[White House Shares AI Labs' Update on Cryptography Risks]]></title>
+        <id>https://thedefiant.io/frontier/ai/white-house-shares-ai-labs-update-on-cryptography-risks</id>
+        <link href="https://thedefiant.io/frontier/ai/white-house-shares-ai-labs-update-on-cryptography-risks"/>
+        <updated>2026-12-05T17:43:44.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI and Anthropic say the findings don’t affect US post-quantum standards. The labs moved up their own upgrades to the first half of 2027.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[OpenAI and Anthropic Say AI Tests Found Cryptography Flaws]]></title>
         <id>https://thedefiant.io/frontier/ai/openai-and-anthropic-say-ai-tests-found-cryptography-flaws</id>
@@ -931,76 +1001,6 @@
         <link href="https://thedefiant.io/news/infrastructure/axelar-proposes-dropping-support-for-23-blockchains"/>
         <updated>2026-12-03T17:05:34.000Z</updated>
         <summary type="html"><![CDATA[Voting closes Dec. 6. If the plan passes, Axelar says users should move Axelar-bridged assets off the affected chains before Jan. 14, ahead of separate votes to cut the connections.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin Falls Below $51,000 After BlackRock-Led ETF Inflow]]></title>
-        <id>https://thedefiant.io/news/markets/bitcoin-falls-below-51-000-after-blackrock-led-etf-inflow</id>
-        <link href="https://thedefiant.io/news/markets/bitcoin-falls-below-51-000-after-blackrock-led-etf-inflow"/>
-        <updated>2026-12-03T17:02:17.000Z</updated>
-        <summary type="html"><![CDATA[The Coinbase low was 18% below its Nov. 14 trough. US spot bitcoin ETFs excluding BlackRock’s fund recorded net withdrawals Wednesday.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin Falls 9% as 79 of Top 100 Crypto Assets Slide]]></title>
-        <id>https://thedefiant.io/news/markets/bitcoin-falls-9-as-79-of-top-100-crypto-assets-slide</id>
-        <link href="https://thedefiant.io/news/markets/bitcoin-falls-9-as-79-of-top-100-crypto-assets-slide"/>
-        <updated>2026-12-03T16:46:23.000Z</updated>
-        <summary type="html"><![CDATA[The total crypto market value fell 6.1% in the 24 hours to late Thursday morning, even as Starknet and Algorand posted double-digit gains.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Baseten Raises $3 Billion at Up to $30 Billion Valuation]]></title>
-        <id>https://thedefiant.io/frontier/ai/baseten-raises-3-billion-at-up-to-30-billion-valuation</id>
-        <link href="https://thedefiant.io/frontier/ai/baseten-raises-3-billion-at-up-to-30-billion-valuation"/>
-        <updated>2026-12-03T16:44:01.000Z</updated>
-        <summary type="html"><![CDATA[Sands Capital and Altimeter Capital led the Series G as Baseten adds model routing and tools for running AI agents to its existing model-serving and training business.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tim Scott Tells Nvidia to Preserve Chip Export Records]]></title>
-        <id>https://thedefiant.io/frontier/regulation/tim-scott-tells-nvidia-to-preserve-chip-export-records</id>
-        <link href="https://thedefiant.io/frontier/regulation/tim-scott-tells-nvidia-to-preserve-chip-export-records"/>
-        <updated>2026-12-03T16:36:23.000Z</updated>
-        <summary type="html"><![CDATA[The Senate Banking chair gave Nvidia until Dec. 10 to confirm it had put a company-wide hold on records involving Megaspeed and other firms.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aave App Adds USDC and USDT Deposits From Solana]]></title>
-        <id>https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana</id>
-        <link href="https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana"/>
-        <updated>2026-12-03T16:25:18.000Z</updated>
-        <summary type="html"><![CDATA[Users can fund their savings balances from a Solana wallet. The update adds a way to deposit, not a Solana lending market.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Snap Starts Shipping Specs AR Glasses, Priced From $2,195]]></title>
-        <id>https://thedefiant.io/frontier/technology/snap-starts-shipping-specs-ar-glasses-priced-from-2-195</id>
-        <link href="https://thedefiant.io/frontier/technology/snap-starts-shipping-specs-ar-glasses-priced-from-2-195"/>
-        <updated>2026-12-03T15:58:47.000Z</updated>
-        <summary type="html"><![CDATA[Snap is filling existing preorders for its standalone glasses. New online orders in the US, UK and France aren’t expected to ship until early 2027.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RWA Perps Hit First $1 Trillion Month in Pyth’s Tally]]></title>
-        <id>https://thedefiant.io/converge/markets/rwa-perps-hit-first-1-trillion-month-in-pyth-s-tally</id>
-        <link href="https://thedefiant.io/converge/markets/rwa-perps-hit-first-1-trillion-month-in-pyth-s-tally"/>
-        <updated>2026-12-03T15:53:57.000Z</updated>
-        <summary type="html"><![CDATA[Trading rose 48% in Pyth’s tally, and 53% of volume in the 25 most-traded US single-stock perps came outside regular market hours.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
