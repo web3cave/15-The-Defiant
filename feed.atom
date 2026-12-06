@@ -1,10 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-06T04:37:04.926Z</id>
+    <id>urn:2026-12-06T14:01:24.085Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-06T04:37:04.926Z</updated>
+    <updated>2026-12-06T14:01:24.085Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17"/>
+        <updated>2026-12-06T12:52:54.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin rose 15.7% from Saturday’s $40,810.66 low on Coinbase but remained below the $47,410 level it hit Friday afternoon.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million]]></title>
+        <id>https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million</id>
+        <link href="https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million"/>
+        <updated>2026-12-06T12:07:12.000Z</updated>
+        <summary type="html"><![CDATA[Blockaid says the attacker took DORY from about 2,250 wallets and minted another 1 million tokens through Dory’s rewards distributor.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade]]></title>
+        <id>https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade</id>
+        <link href="https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade"/>
+        <updated>2026-12-06T10:16:06.000Z</updated>
+        <summary type="html"><![CDATA[TAO holders can opt into three signing schemes for native transactions. OpenTensor’s Dec. 5 post gave no date for the network-wide migration.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZODL Says Zcash Security Shouldn’t Be Put to a Vote]]></title>
+        <id>https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote</id>
+        <link href="https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote"/>
+        <updated>2026-12-06T09:53:31.000Z</updated>
+        <summary type="html"><![CDATA[The developer backs the substance of all three ballot measures but says independent cryptographers, not coinholders, should judge whether new safeguards are sound.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Galaxy Links Early Bitcoin Moves to Craig Wright Rebuttal]]></title>
+        <id>https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal</id>
+        <link href="https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal"/>
+        <updated>2026-12-06T09:46:56.000Z</updated>
+        <summary type="html"><![CDATA[Galaxy reported 73 matches between spent mining rewards and keys used in the 2020 message. A broader watchlist tally reached about 12,750 BTC early Sunday.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says]]></title>
+        <id>https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says</id>
+        <link href="https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says"/>
+        <updated>2026-12-06T07:26:05.000Z</updated>
+        <summary type="html"><![CDATA[Galaxy’s Alex Thorn found no evidence of Bitcoin sales during the selloff. The main wallet tagged as Tether’s reserve still holds about 96,932 BTC.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Morpho Sees $118 Million in cbBTC Seized in a Day]]></title>
         <id>https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day</id>
@@ -941,66 +1001,6 @@
         <link href="https://thedefiant.io/news/security/bitcoin-signature-claim-stops-short-of-a-break"/>
         <updated>2026-12-03T18:03:43.000Z</updated>
         <summary type="html"><![CDATA[Tux Pacific floated a lower security estimate for the curve Bitcoin and Ethereum use, but her own notes don’t show what it would take to recover a real key.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Senators Press Nvidia’s Huang on Chip Exports to China]]></title>
-        <id>https://thedefiant.io/frontier/ai/senators-press-nvidia-s-huang-on-chip-exports-to-china</id>
-        <link href="https://thedefiant.io/frontier/ai/senators-press-nvidia-s-huang-on-chip-exports-to-china"/>
-        <updated>2026-12-03T17:51:41.000Z</updated>
-        <summary type="html"><![CDATA[The Nvidia CEO told senators he believed computers containing its chips were being smuggled. He also called remote access to advanced chips overseas a feature of the previous US policy, not a loophole.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CoinMarketCap Reports $3.6 Billion in Crypto Liquidations]]></title>
-        <id>https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations</id>
-        <link href="https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations"/>
-        <updated>2026-12-03T17:51:38.000Z</updated>
-        <summary type="html"><![CDATA[Bitcoin contracts accounted for roughly three-quarters of CoinMarketCap’s 24-hour tally. Bets on rising crypto prices made up $3.2 billion of the total.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Releases MedGemma 2 for Local Healthcare AI]]></title>
-        <id>https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai</id>
-        <link href="https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai"/>
-        <updated>2026-12-03T17:50:19.000Z</updated>
-        <summary type="html"><![CDATA[The Gemma 4-based update lets developers build apps that query authorized patient records and cite hospital guidelines.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[About 1,300 Early Bitcoin Move After Nearly 17 Years]]></title>
-        <id>https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years</id>
-        <link href="https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years"/>
-        <updated>2026-12-03T17:43:10.000Z</updated>
-        <summary type="html"><![CDATA[Kairos Research traced the old mining rewards to fresh addresses and saw no transfers to exchanges in its initial review, even as bitcoin fell about 10%.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[StarkWare Targets January Testnet for Post-Quantum Chain]]></title>
-        <id>https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain</id>
-        <link href="https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain"/>
-        <updated>2026-12-03T17:31:26.000Z</updated>
-        <summary type="html"><![CDATA[The proposed base chain would hold STRK and take over settlement from Ethereum, while Starknet’s existing Layer 2 would still run applications.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia’s Huang Defends $25 Million Ballroom Donation]]></title>
-        <id>https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation</id>
-        <link href="https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation"/>
-        <updated>2026-12-03T17:29:51.000Z</updated>
-        <summary type="html"><![CDATA[A senator pressed Jensen Huang on the gift during a chip export hearing. A House lawmaker said the administration sought the money before it opened the door to H200 sales in China.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>

@@ -6,6 +6,66 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
+          "author": "The Defiant",
+          "description": "Bitcoin rose 15.7% from Saturday’s $40,810.66 low on Coinbase but remained below the $47,410 level it hit Friday afternoon.",
+          "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
+          "publishedOn": "2026-12-06T12:52:54.000Z",
+          "wordCount": null,
+          "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+          "author": "The Defiant",
+          "description": "Blockaid says the attacker took DORY from about 2,250 wallets and minted another 1 million tokens through Dory’s rewards distributor.",
+          "link": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+          "publishedOn": "2026-12-06T12:07:12.000Z",
+          "wordCount": null,
+          "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+          "author": "The Defiant",
+          "description": "TAO holders can opt into three signing schemes for native transactions. OpenTensor’s Dec. 5 post gave no date for the network-wide migration.",
+          "link": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+          "publishedOn": "2026-12-06T10:16:06.000Z",
+          "wordCount": null,
+          "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
+          "author": "The Defiant",
+          "description": "The developer backs the substance of all three ballot measures but says independent cryptographers, not coinholders, should judge whether new safeguards are sound.",
+          "link": "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
+          "publishedOn": "2026-12-06T09:53:31.000Z",
+          "wordCount": null,
+          "title": "ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
+          "author": "The Defiant",
+          "description": "Galaxy reported 73 matches between spent mining rewards and keys used in the 2020 message. A broader watchlist tally reached about 12,750 BTC early Sunday.",
+          "link": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
+          "publishedOn": "2026-12-06T09:46:56.000Z",
+          "wordCount": null,
+          "title": "Galaxy Links Early Bitcoin Moves to Craig Wright Rebuttal",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
+          "author": "The Defiant",
+          "description": "Galaxy’s Alex Thorn found no evidence of Bitcoin sales during the selloff. The main wallet tagged as Tether’s reserve still holds about 96,932 BTC.",
+          "link": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
+          "publishedOn": "2026-12-06T07:26:05.000Z",
+          "wordCount": null,
+          "title": "Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
           "author": "The Defiant",
           "description": "Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized.",
@@ -943,66 +1003,6 @@
           "publishedOn": "2026-12-03T18:03:43.000Z",
           "wordCount": null,
           "title": "Bitcoin Signature Claim Stops Short of a Break",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/senators-press-nvidia-s-huang-on-chip-exports-to-china",
-          "author": "The Defiant",
-          "description": "The Nvidia CEO told senators he believed computers containing its chips were being smuggled. He also called remote access to advanced chips overseas a feature of the previous US policy, not a loophole.",
-          "link": "https://thedefiant.io/frontier/ai/senators-press-nvidia-s-huang-on-chip-exports-to-china",
-          "publishedOn": "2026-12-03T17:51:41.000Z",
-          "wordCount": null,
-          "title": "Senators Press Nvidia’s Huang on Chip Exports to China",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations",
-          "author": "The Defiant",
-          "description": "Bitcoin contracts accounted for roughly three-quarters of CoinMarketCap’s 24-hour tally. Bets on rising crypto prices made up $3.2 billion of the total.",
-          "link": "https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations",
-          "publishedOn": "2026-12-03T17:51:38.000Z",
-          "wordCount": null,
-          "title": "CoinMarketCap Reports $3.6 Billion in Crypto Liquidations",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai",
-          "author": "The Defiant",
-          "description": "The Gemma 4-based update lets developers build apps that query authorized patient records and cite hospital guidelines.",
-          "link": "https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai",
-          "publishedOn": "2026-12-03T17:50:19.000Z",
-          "wordCount": null,
-          "title": "Google Releases MedGemma 2 for Local Healthcare AI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years",
-          "author": "The Defiant",
-          "description": "Kairos Research traced the old mining rewards to fresh addresses and saw no transfers to exchanges in its initial review, even as bitcoin fell about 10%.",
-          "link": "https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years",
-          "publishedOn": "2026-12-03T17:43:10.000Z",
-          "wordCount": null,
-          "title": "About 1,300 Early Bitcoin Move After Nearly 17 Years",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain",
-          "author": "The Defiant",
-          "description": "The proposed base chain would hold STRK and take over settlement from Ethereum, while Starknet’s existing Layer 2 would still run applications.",
-          "link": "https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain",
-          "publishedOn": "2026-12-03T17:31:26.000Z",
-          "wordCount": null,
-          "title": "StarkWare Targets January Testnet for Post-Quantum Chain",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation",
-          "author": "The Defiant",
-          "description": "A senator pressed Jensen Huang on the gift during a chip export hearing. A House lawmaker said the administration sought the money before it opened the door to H200 sales in China.",
-          "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation",
-          "publishedOn": "2026-12-03T17:29:51.000Z",
-          "wordCount": null,
-          "title": "Nvidia’s Huang Defends $25 Million Ballroom Donation",
           "imageUrl": null
         }
       ]
