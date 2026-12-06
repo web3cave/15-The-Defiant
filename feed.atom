@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-05T23:32:43.917Z</id>
+    <id>urn:2026-12-06T04:37:04.926Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-05T23:32:43.917Z</updated>
+    <updated>2026-12-06T04:37:04.926Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Morpho Sees $118 Million in cbBTC Seized in a Day]]></title>
+        <id>https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day</id>
+        <link href="https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day"/>
+        <updated>2026-12-06T02:47:50.000Z</updated>
+        <summary type="html"><![CDATA[Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OKX Plans Custody Changes After AI Cryptography Warning]]></title>
+        <id>https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning</id>
+        <link href="https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning"/>
+        <updated>2026-12-05T23:49:13.000Z</updated>
+        <summary type="html"><![CDATA[The exchange plans to limit how much any one wallet or key can put at risk and use addresses with unexposed public keys for deep cold storage where possible.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide]]></title>
         <id>https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide</id>
@@ -981,26 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation"/>
         <updated>2026-12-03T17:29:51.000Z</updated>
         <summary type="html"><![CDATA[A senator pressed Jensen Huang on the gift during a chip export hearing. A House lawmaker said the administration sought the money before it opened the door to H200 sales in China.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[StarkWare Proposes Moving Starknet Settlement Off Ethereum]]></title>
-        <id>https://thedefiant.io/news/blockchains/starkware-proposes-moving-starknet-settlement-off-ethereum</id>
-        <link href="https://thedefiant.io/news/blockchains/starkware-proposes-moving-starknet-settlement-off-ethereum"/>
-        <updated>2026-12-03T17:21:51.000Z</updated>
-        <summary type="html"><![CDATA[The new chain, designed to resist quantum attacks, is targeted for early 2027. STRK holders would have to approve the settlement switch.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Axelar Proposes Dropping Support for 23 Blockchains]]></title>
-        <id>https://thedefiant.io/news/infrastructure/axelar-proposes-dropping-support-for-23-blockchains</id>
-        <link href="https://thedefiant.io/news/infrastructure/axelar-proposes-dropping-support-for-23-blockchains"/>
-        <updated>2026-12-03T17:05:34.000Z</updated>
-        <summary type="html"><![CDATA[Voting closes Dec. 6. If the plan passes, Axelar says users should move Axelar-bridged assets off the affected chains before Jan. 14, ahead of separate votes to cut the connections.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
