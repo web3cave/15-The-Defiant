@@ -6,6 +6,126 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/frontier/ai/replit-buys-cline-the-open-source-ai-coding-agent",
+          "author": "The Defiant",
+          "description": "Replit gets technology for running agents on company infrastructure. Cline’s coding tools will stay available, but its credits and ClinePass end Jan. 15.",
+          "link": "https://thedefiant.io/frontier/ai/replit-buys-cline-the-open-source-ai-coding-agent",
+          "publishedOn": "2026-12-16T16:22:24.000Z",
+          "wordCount": null,
+          "title": "Replit Buys Cline, the Open-Source AI Coding Agent",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/anthropic-confirms-arm-helped-build-ai-hardware-standard",
+          "author": "The Defiant",
+          "description": "The Model Hardware Standard remains in research preview. Arm says Infineon and AWS are adding support, while NXP and Oracle are exploring integrations.",
+          "link": "https://thedefiant.io/frontier/ai/anthropic-confirms-arm-helped-build-ai-hardware-standard",
+          "publishedOn": "2026-12-16T16:12:19.000Z",
+          "wordCount": null,
+          "title": "Anthropic Confirms Arm Helped Build AI Hardware Standard",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/google-debuts-gemini-titanium-for-vetted-defenders",
+          "author": "The Defiant",
+          "description": "The cybersecurity model is rolling out through a stricter Fairwind tier. DeepMind reported that Titanium outscored Gemini 4 Neon on a software patching benchmark.",
+          "link": "https://thedefiant.io/frontier/ai/google-debuts-gemini-titanium-for-vetted-defenders",
+          "publishedOn": "2026-12-16T16:11:39.000Z",
+          "wordCount": null,
+          "title": "Google Debuts Gemini Titanium for Vetted Defenders",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/arm-details-fleet-support-for-anthropic-s-ai-hardware-standard",
+          "author": "The Defiant",
+          "description": "AWS is adding support and Universal Robots has demonstrated the standard on its robot arms, while NXP and Oracle are still exploring integrations.",
+          "link": "https://thedefiant.io/frontier/ai/arm-details-fleet-support-for-anthropic-s-ai-hardware-standard",
+          "publishedOn": "2026-12-16T16:10:50.000Z",
+          "wordCount": null,
+          "title": "Arm Details Fleet Support for Anthropic’s AI Hardware Standard",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/technology/tesla-seeks-california-permit-for-driverless-testing",
+          "author": "The Defiant",
+          "description": "The DMV is reviewing the application, Bloomberg reported. Even if granted, the permit would not let Tesla charge for driverless rides.",
+          "link": "https://thedefiant.io/frontier/technology/tesla-seeks-california-permit-for-driverless-testing",
+          "publishedOn": "2026-12-16T16:03:11.000Z",
+          "wordCount": null,
+          "title": "Tesla Seeks California Permit for Driverless Testing",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/physical-intelligence-unveils-1-for-longer-robot-tasks",
+          "author": "The Defiant",
+          "description": "The model trains on robot actions alongside images, video and language. The company is directing developers to its partner API beta.",
+          "link": "https://thedefiant.io/frontier/ai/physical-intelligence-unveils-1-for-longer-robot-tasks",
+          "publishedOn": "2026-12-16T15:56:36.000Z",
+          "wordCount": null,
+          "title": "Physical Intelligence Unveils π1 for Longer Robot Tasks",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
+          "author": "The Defiant",
+          "description": "HYPE also held up better in dollar terms over four weeks, losing 11.3% while bitcoin fell 31.8%, based on CoinGecko’s daily snapshots.",
+          "link": "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
+          "publishedOn": "2026-12-16T15:52:03.000Z",
+          "wordCount": null,
+          "title": "Hyperliquid’s HYPE Sets Record Against Bitcoin",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/all-13-ai-models-took-forbidden-actions-in-agent-test",
+          "author": "The Defiant",
+          "description": "In MLCommons’ simulated attack runs where a forbidden action occurred, agents usually still finished the assigned task.",
+          "link": "https://thedefiant.io/frontier/ai/all-13-ai-models-took-forbidden-actions-in-agent-test",
+          "publishedOn": "2026-12-16T15:51:34.000Z",
+          "wordCount": null,
+          "title": "All 13 AI Models Took Forbidden Actions in Agent Test",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/ton-wallets-add-optional-post-quantum-backup-keys",
+          "author": "The Defiant",
+          "description": "Gram Wallet and My Wallet can register the backups on TON’s live network. Validator tools are next, and the keys used to approve transfers haven’t changed.",
+          "link": "https://thedefiant.io/news/security/ton-wallets-add-optional-post-quantum-backup-keys",
+          "publishedOn": "2026-12-16T15:33:04.000Z",
+          "wordCount": null,
+          "title": "TON Wallets Add Optional Post-Quantum Backup Keys",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits",
+          "author": "The Defiant",
+          "description": "Two prototype runs show how larger signatures can leave less room for transactions as Solana developers target March 2027 for securing assets on mainnet.",
+          "link": "https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits",
+          "publishedOn": "2026-12-16T15:26:51.000Z",
+          "wordCount": null,
+          "title": "Anza Tests Solana’s Post-Quantum Transaction Limits",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/bitcoin-falls-below-44-000-after-778-million-in-us-spot-bitcoin-etf-outflows",
+          "author": "The Defiant",
+          "description": "Bitcoin’s Coinbase low was 15% below its Dec. 3 trough. Four sessions of US spot bitcoin ETF withdrawals through Tuesday nearly erased the preceding three sessions’ net inflows.",
+          "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-44-000-after-778-million-in-us-spot-bitcoin-etf-outflows",
+          "publishedOn": "2026-12-16T15:16:29.000Z",
+          "wordCount": null,
+          "title": "Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/technology/us-offers-fervo-up-to-4-8-billion-for-utah-geothermal",
+          "author": "The Defiant",
+          "description": "The conditional loan would support 400 megawatts already under construction. Financing for another 600 megawatts requires a power purchase agreement approved by the Energy Department.",
+          "link": "https://thedefiant.io/frontier/technology/us-offers-fervo-up-to-4-8-billion-for-utah-geothermal",
+          "publishedOn": "2026-12-16T15:06:05.000Z",
+          "wordCount": null,
+          "title": "US Offers Fervo Up to $4.8 Billion for Utah Geothermal",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
           "author": "The Defiant",
           "description": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents.",
@@ -13,6 +133,156 @@
           "publishedOn": "2026-12-16T15:00:00.000Z",
           "wordCount": null,
           "title": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/gemini-helps-show-a-3d-quantum-memory-model-can-handle-heat-and-weak-flaws-together",
+          "author": "The Defiant",
+          "description": "Stanford physicist Patrick Hayden credits Gemini 4 with most of the detailed reasoning. Lean 4 checked core theorems about the model, not a working device.",
+          "link": "https://thedefiant.io/frontier/ai/gemini-helps-show-a-3d-quantum-memory-model-can-handle-heat-and-weak-flaws-together",
+          "publishedOn": "2026-12-16T14:49:15.000Z",
+          "wordCount": null,
+          "title": "Gemini Helps Show a 3D Quantum Memory Model Can Handle Heat and Weak Flaws Together",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/technology/apple-and-micron-strike-8-5-billion-us-memory-deal",
+          "author": "The Defiant",
+          "description": "Micron will spend more than $1 billion to expand its Virginia factory and expects to start making low-power memory for Apple’s 5G modems in 2028.",
+          "link": "https://thedefiant.io/frontier/technology/apple-and-micron-strike-8-5-billion-us-memory-deal",
+          "publishedOn": "2026-12-16T14:40:09.000Z",
+          "wordCount": null,
+          "title": "Apple and Micron Strike $8.5 Billion US Memory Deal",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/rootstock-sets-january-fork-to-rework-its-bitcoin-bridge",
+          "author": "The Defiant",
+          "description": "Cardamom targets withdrawal delays when the bridge’s signers change, without shortening the standard confirmation wait.",
+          "link": "https://thedefiant.io/news/blockchains/rootstock-sets-january-fork-to-rework-its-bitcoin-bridge",
+          "publishedOn": "2026-12-16T14:27:52.000Z",
+          "wordCount": null,
+          "title": "Rootstock Sets January Fork to Rework Its Bitcoin Bridge",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/databricks-is-raising-4-billion-at-a-236-billion-valuation",
+          "author": "The Defiant",
+          "description": "Databricks says its revenue run-rate topped $8 billion. It released an initial open-source version of Unity Ontology, one of two products it plans to fund with the raise.",
+          "link": "https://thedefiant.io/frontier/ai/databricks-is-raising-4-billion-at-a-236-billion-valuation",
+          "publishedOn": "2026-12-16T13:42:23.000Z",
+          "wordCount": null,
+          "title": "Databricks Is Raising $4 Billion at a $236 Billion Valuation",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/apple-sells-higher-daily-siri-ai-limits-with-icloud",
+          "author": "The Defiant",
+          "description": "The $0.99 US storage plan gets the same daily limit as free users. Higher allowances start at $2.99 a month as iOS 27.3 expands what Siri can do.",
+          "link": "https://thedefiant.io/frontier/ai/apple-sells-higher-daily-siri-ai-limits-with-icloud",
+          "publishedOn": "2026-12-16T13:30:50.000Z",
+          "wordCount": null,
+          "title": "Apple Sells Higher Daily Siri AI Limits With iCloud+",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/david-baker-s-lab-remeasures-data-after-ai-assisted-scan",
+          "author": "The Defiant",
+          "description": "The Nobel laureate apologized after Blacklight Science flagged numbers in a Nature paper that it said matched the output of a random-number generator.",
+          "link": "https://thedefiant.io/frontier/ai/david-baker-s-lab-remeasures-data-after-ai-assisted-scan",
+          "publishedOn": "2026-12-16T12:20:28.000Z",
+          "wordCount": null,
+          "title": "David Baker’s Lab Remeasures Data After AI-Assisted Scan",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/technology/d-wave-lands-its-first-gate-model-quantum-computer-order",
+          "author": "The Defiant",
+          "description": "QuantumCT agreed to pay $15 million for a 17-qubit machine to be installed in New Haven. D-Wave says it has begun testing error detection and correction on its first system.",
+          "link": "https://thedefiant.io/frontier/technology/d-wave-lands-its-first-gate-model-quantum-computer-order",
+          "publishedOn": "2026-12-16T12:17:03.000Z",
+          "wordCount": null,
+          "title": "D-Wave Lands Its First Gate-Model Quantum Computer Order",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/binance-disputes-trump-media-bitcoin-deposit-reports",
+          "author": "The Defiant",
+          "description": "A wallet Arkham links to Trump Media sent 900 BTC in six transfers to an address Binance says belongs to an over-the-counter broker.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/binance-disputes-trump-media-bitcoin-deposit-reports",
+          "publishedOn": "2026-12-16T12:14:50.000Z",
+          "wordCount": null,
+          "title": "Binance Disputes Trump Media Bitcoin Deposit Reports",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/wisdomtree-brings-its-treasury-fund-to-tempo",
+          "author": "The Defiant",
+          "description": "WisdomTree named USDC and OUSD as funding options for eligible fintechs and neobanks integrating the fund through Privy’s Earn API.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/wisdomtree-brings-its-treasury-fund-to-tempo",
+          "publishedOn": "2026-12-16T11:36:38.000Z",
+          "wordCount": null,
+          "title": "WisdomTree Brings Its Treasury Fund to Tempo",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/ai-bust-could-hit-some-us-life-insurers-hard-study-finds",
+          "author": "The Defiant",
+          "description": "Life insurers held about 30% of the $51 billion in US data-center securitizations the researchers could identify by tranche at the end of 2025.",
+          "link": "https://thedefiant.io/frontier/ai/ai-bust-could-hit-some-us-life-insurers-hard-study-finds",
+          "publishedOn": "2026-12-16T11:28:33.000Z",
+          "wordCount": null,
+          "title": "AI Bust Could Hit Some US Life Insurers Hard, Study Finds",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/ledger-details-software-flaw-that-put-taproot-keys-at-risk",
+          "author": "The Defiant",
+          "description": "The hardware wallet maker says Taproot users who sent bitcoin with an affected version of its Bitcoin app should update and move their funds.",
+          "link": "https://thedefiant.io/news/security/ledger-details-software-flaw-that-put-taproot-keys-at-risk",
+          "publishedOn": "2026-12-16T11:23:46.000Z",
+          "wordCount": null,
+          "title": "Ledger Details Software Flaw That Put Taproot Keys at Risk",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/defi/dydx-votes-on-delisting-27-perpetual-markets",
+          "author": "The Defiant",
+          "description": "The proposals include DYDX-USD. Both are short of the 50% turnout required before voting closes Dec. 18.",
+          "link": "https://thedefiant.io/news/defi/dydx-votes-on-delisting-27-perpetual-markets",
+          "publishedOn": "2026-12-16T11:22:09.000Z",
+          "wordCount": null,
+          "title": "dYdX Votes on Delisting 27 Perpetual Markets",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/lloyds-brings-bank-deposits-onchain-to-settle-fund-trades",
+          "author": "The Defiant",
+          "description": "The UK bank’s Dec. 7 rollout lets selected companies and institutions trade money market fund units, with payment and delivery happening together.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/lloyds-brings-bank-deposits-onchain-to-settle-fund-trades",
+          "publishedOn": "2026-12-16T10:09:43.000Z",
+          "wordCount": null,
+          "title": "Lloyds Brings Bank Deposits Onchain to Settle Fund Trades",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+          "author": "The Defiant",
+          "description": "The General Court upheld Italy’s power to refer the below-threshold AI deal but found that the 15-working-day clock started before Nvidia formally notified the Italian regulator.",
+          "link": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+          "publishedOn": "2026-12-16T08:56:17.000Z",
+          "wordCount": null,
+          "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
+          "author": "The Defiant",
+          "description": "The withdrawal would take nearly a quarter of the fund’s Dec. 16 balance. The vote now open covers a separate 3 million USDC treasury contribution.",
+          "link": "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
+          "publishedOn": "2026-12-16T07:48:11.000Z",
+          "wordCount": null,
+          "title": "Arcus Seeks $2M From dYdX’s Trader Insurance Fund",
           "imageUrl": null
         },
         {
@@ -733,276 +1003,6 @@
           "publishedOn": "2026-12-14T23:12:27.000Z",
           "wordCount": null,
           "title": "OpenAI’s Human Oversight Plan Stops Short of a Pause Rule",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/zcash-hits-lowest-since-aug-21-on-kraken",
-          "author": "The Defiant",
-          "description": "ZEC touched $601.23 on Kraken and fell 12.9% over 24 hours, a steeper drop than bitcoin or ether. Since Nov. 20, bitcoin has lost more.",
-          "link": "https://thedefiant.io/news/markets/zcash-hits-lowest-since-aug-21-on-kraken",
-          "publishedOn": "2026-12-14T23:07:15.000Z",
-          "wordCount": null,
-          "title": "Zcash Hits Lowest Since Aug. 21 on Kraken",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/infrastructure/oracle-says-openai-s-texas-stargate-campus-is-complete",
-          "author": "The Defiant",
-          "description": "OpenAI was already running AI workloads at the Abilene site. Its 1.2-gigawatt grid connection measures power capacity, not how much computing power is online.",
-          "link": "https://thedefiant.io/frontier/infrastructure/oracle-says-openai-s-texas-stargate-campus-is-complete",
-          "publishedOn": "2026-12-14T22:57:07.000Z",
-          "wordCount": null,
-          "title": "Oracle Says OpenAI’s Texas Stargate Campus Is Complete",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
-          "author": "The Defiant",
-          "description": "Ether fell 5.6% in 24 hours on Coinbase, outpacing bitcoin’s 4.4% drop. Both stayed above their Dec. 5 lows.",
-          "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
-          "publishedOn": "2026-12-14T22:51:00.000Z",
-          "wordCount": null,
-          "title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/technology/kodiak-starts-driverless-ikea-freight-runs-in-texas",
-          "author": "The Defiant",
-          "description": "The overnight service runs with no one in the cab on a 219-mile stretch between Dallas and Houston, not the full delivery route.",
-          "link": "https://thedefiant.io/frontier/technology/kodiak-starts-driverless-ikea-freight-runs-in-texas",
-          "publishedOn": "2026-12-14T22:17:59.000Z",
-          "wordCount": null,
-          "title": "Kodiak Starts Driverless IKEA Freight Runs in Texas",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine",
-          "author": "The Defiant",
-          "description": "Polymarket reported a roughly 200-fold gap in order placement response times at the 99th percentile. It tested NEX in a sandbox over a private connection.",
-          "link": "https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine",
-          "publishedOn": "2026-12-14T22:17:24.000Z",
-          "wordCount": null,
-          "title": "Polymarket Switches DeFi Trading to New NEX Engine",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule",
-          "author": "The Defiant",
-          "description": "The coalition wants a federal court to delay the rule’s Feb. 8 start and declare that it does not override state sports gambling laws.",
-          "link": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule",
-          "publishedOn": "2026-12-14T22:15:57.000Z",
-          "wordCount": null,
-          "title": "24 States Sue to Block CFTC Prediction Market Rule",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/meta-releases-open-source-tools-for-ai-code-proofs",
-          "author": "The Defiant",
-          "description": "Meta says it used the tools on Apache security fixes and internal C++ code. The proofs cover specific properties, not entire systems.",
-          "link": "https://thedefiant.io/frontier/ai/meta-releases-open-source-tools-for-ai-code-proofs",
-          "publishedOn": "2026-12-14T21:53:53.000Z",
-          "wordCount": null,
-          "title": "Meta Releases Open-Source Tools for AI Code Proofs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/regulation/us-weighs-mandatory-approval-for-top-ai-models-axios",
-          "author": "The Defiant",
-          "description": "Classifying some advanced AI research, another option Axios reported, could limit which researchers can work on it.",
-          "link": "https://thedefiant.io/frontier/regulation/us-weighs-mandatory-approval-for-top-ai-models-axios",
-          "publishedOn": "2026-12-14T21:50:00.000Z",
-          "wordCount": null,
-          "title": "US Weighs Mandatory Approval for Top AI Models: Axios",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/franklin-templeton-holds-lead-in-tokenized-treasuries",
-          "author": "The Defiant",
-          "description": "Token Terminal puts Franklin’s share at about 21%, up from 9% at the start of 2026. RWA.xyz also ranks it first, but shows Ondo much closer.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/franklin-templeton-holds-lead-in-tokenized-treasuries",
-          "publishedOn": "2026-12-14T21:44:05.000Z",
-          "wordCount": null,
-          "title": "Franklin Templeton Holds Lead in Tokenized Treasuries",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
-          "author": "The Defiant",
-          "description": "Eligible US issuers can seek temporary waivers, but a pending application alone won’t let them keep issuing.",
-          "link": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
-          "publishedOn": "2026-12-14T21:35:08.000Z",
-          "wordCount": null,
-          "title": "OCC Opens Stablecoin Licensing Ahead of Jan. 18 Rule",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/cloudflare-signs-8-6-billion-plus-ai-compute-deal",
-          "author": "The Defiant",
-          "description": "Cloudflare expects to spend about $2.3 billion on the buildout and deliver the first CPU capacity at the end of its second fiscal quarter of 2027.",
-          "link": "https://thedefiant.io/frontier/ai/cloudflare-signs-8-6-billion-plus-ai-compute-deal",
-          "publishedOn": "2026-12-14T21:34:57.000Z",
-          "wordCount": null,
-          "title": "Cloudflare Signs $8.6 Billion-Plus AI Compute Deal",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-shareholders-back-tae-fusion-deal-report",
-          "author": "The Defiant",
-          "description": "The Truth Social owner borrowed $450 million against bitcoin to retire debt and says it will look to sell unpledged coins to fund operations, including after the merger.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-shareholders-back-tae-fusion-deal-report",
-          "publishedOn": "2026-12-14T21:28:22.000Z",
-          "wordCount": null,
-          "title": "Trump Media Shareholders Back TAE Fusion Deal: Report",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/oracle-s-cloud-sales-surge-as-capital-spending-jumps",
-          "author": "The Defiant",
-          "description": "Cloud infrastructure revenue rose 146%, but Oracle’s contract backlog shrank from the prior quarter even as it signed $42 billion in new cloud infrastructure deals.",
-          "link": "https://thedefiant.io/frontier/ai/oracle-s-cloud-sales-surge-as-capital-spending-jumps",
-          "publishedOn": "2026-12-14T21:17:33.000Z",
-          "wordCount": null,
-          "title": "Oracle’s Cloud Sales Surge as Capital Spending Jumps",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips",
-          "author": "The Defiant",
-          "description": "The AI developer named Huawei’s Ascend 950DT but did not say which training stage it handled or how much of the work it did.",
-          "link": "https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips",
-          "publishedOn": "2026-12-14T21:14:54.000Z",
-          "wordCount": null,
-          "title": "DeepSeek Says It Trained Flash on Huawei and Nvidia Chips",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/babylon-s-active-bitcoin-stake-falls-about-90",
-          "author": "The Defiant",
-          "description": "Most of the decline came before Kraken’s announced Dec. 10 cutoff. Babylon’s own plan to end Bitcoin staking has not gone to a vote.",
-          "link": "https://thedefiant.io/news/defi/babylon-s-active-bitcoin-stake-falls-about-90",
-          "publishedOn": "2026-12-14T21:04:05.000Z",
-          "wordCount": null,
-          "title": "Babylon’s Active Bitcoin Stake Falls About 90%",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/markets/nasdaq-100-to-drop-coreweave-as-anthropic-joins",
-          "author": "The Defiant",
-          "description": "Nasdaq named CoreWeave among five companies leaving the index and kept Anthropic’s Dec. 21 entry date after officials from five US states sought a delay.",
-          "link": "https://thedefiant.io/frontier/markets/nasdaq-100-to-drop-coreweave-as-anthropic-joins",
-          "publishedOn": "2026-12-14T21:03:43.000Z",
-          "wordCount": null,
-          "title": "Nasdaq-100 to Drop CoreWeave as Anthropic Joins",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/cefi/strategy-raises-preferred-stock-buyback-cap-to-5b",
-          "author": "The Defiant",
-          "description": "Common-stock sales funded a $307.2 million STRC buyback and a $23.8 million purchase of 500 bitcoin.",
-          "link": "https://thedefiant.io/news/cefi/strategy-raises-preferred-stock-buyback-cap-to-5b",
-          "publishedOn": "2026-12-14T21:03:20.000Z",
-          "wordCount": null,
-          "title": "Strategy Raises Preferred Stock Buyback Cap to $5B",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/markets/strive-s-sata-hits-record-low-pushing-yield-above-19",
-          "author": "The Defiant",
-          "description": "Strive reported no preferred-share sales through its at-the-market programs in the latest reported week, while common-stock sales raised $11.8 million before commissions.",
-          "link": "https://thedefiant.io/converge/markets/strive-s-sata-hits-record-low-pushing-yield-above-19",
-          "publishedOn": "2026-12-14T21:01:18.000Z",
-          "wordCount": null,
-          "title": "Strive’s SATA Hits Record Low, Pushing Yield Above 19%",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/regulation/congress-gives-final-approval-to-supersonic-flight-bill",
-          "author": "The Defiant",
-          "description": "The bill heads to President Trump and would give the FAA two years after enactment to set a noise-based standard. The overland flight restriction stays in place.",
-          "link": "https://thedefiant.io/frontier/regulation/congress-gives-final-approval-to-supersonic-flight-bill",
-          "publishedOn": "2026-12-14T20:44:09.000Z",
-          "wordCount": null,
-          "title": "Congress Gives Final Approval to Supersonic Flight Bill",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/extended-to-require-delegation-for-xten-staking-rewards",
-          "author": "The Defiant",
-          "description": "Stakers who choose a validator and delegate before 7 p.m. ET on Dec. 14 can keep earning without a gap. Delegating does not change their League tier.",
-          "link": "https://thedefiant.io/news/defi/extended-to-require-delegation-for-xten-staking-rewards",
-          "publishedOn": "2026-12-14T20:27:48.000Z",
-          "wordCount": null,
-          "title": "Extended to Require Delegation for XTEN Staking Rewards",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/hacks/us-and-allies-disrupt-akira-ransomware-infrastructure",
-          "author": "The Defiant",
-          "description": "The Justice Department reported about $3 million in USDT seizures. The FBI says they took place in 2025 and covered funds tied to Akira and earlier ransomware brands.",
-          "link": "https://thedefiant.io/news/hacks/us-and-allies-disrupt-akira-ransomware-infrastructure",
-          "publishedOn": "2026-12-14T19:58:43.000Z",
-          "wordCount": null,
-          "title": "US and Allies Disrupt Akira Ransomware Infrastructure",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/technology/antares-nuclear-raises-465-million-for-microreactors",
-          "author": "The Defiant",
-          "description": "Paradigm led the equity portion of the Series D. Antares plans to test an electricity-producing reactor in 2027 before deploying one at Fort Bragg.",
-          "link": "https://thedefiant.io/frontier/technology/antares-nuclear-raises-465-million-for-microreactors",
-          "publishedOn": "2026-12-14T19:32:16.000Z",
-          "wordCount": null,
-          "title": "Antares Nuclear Raises $465 Million for Microreactors",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice",
-          "author": "The Defiant",
-          "description": "A live desktop feed replaces the old screenshot loop, letting the agent see what changes on screen as it clicks and types.",
-          "link": "https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice",
-          "publishedOn": "2026-12-14T19:17:08.000Z",
-          "wordCount": null,
-          "title": "OpenAI’s Skydive Lets ChatGPT Control a Mac by Voice",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/metamask-adds-robinhood-stock-tokens-through-arcus",
-          "author": "The Defiant",
-          "description": "Arcus says it quotes 250 or more stock tokens in the wallet’s browser extension and mobile app. MetaMask’s standard swap fee still applies.",
-          "link": "https://thedefiant.io/news/defi/metamask-adds-robinhood-stock-tokens-through-arcus",
-          "publishedOn": "2026-12-14T19:15:05.000Z",
-          "wordCount": null,
-          "title": "MetaMask Adds Robinhood Stock Tokens Through Arcus",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openai-merges-chatgpt-s-chat-and-work-starting-with-pro",
-          "author": "The Defiant",
-          "description": "Plus and Business are next in line. Ordinary Instant text chats don’t count toward the new shared ChatGPT and Codex allowance.",
-          "link": "https://thedefiant.io/frontier/ai/openai-merges-chatgpt-s-chat-and-work-starting-with-pro",
-          "publishedOn": "2026-12-14T18:46:15.000Z",
-          "wordCount": null,
-          "title": "OpenAI Merges ChatGPT’s Chat and Work, Starting With Pro",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/apple-delays-siri-recap-and-live-rewind-for-apple-watch",
-          "author": "The Defiant",
-          "description": "The opt-in tools will stay in developer and public betas. Apple did not give a new date for a wider release.",
-          "link": "https://thedefiant.io/frontier/ai/apple-delays-siri-recap-and-live-rewind-for-apple-watch",
-          "publishedOn": "2026-12-14T18:36:10.000Z",
-          "wordCount": null,
-          "title": "Apple Delays Siri Recap and Live Rewind for Apple Watch",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/clear-street-takes-tokenized-margin-for-cme-futures",
-          "author": "The Defiant",
-          "description": "Trading firm QCP kept earning interest on its Treasury fund shares until it sent them to its futures broker, Lynq said.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/clear-street-takes-tokenized-margin-for-cme-futures",
-          "publishedOn": "2026-12-14T18:24:57.000Z",
-          "wordCount": null,
-          "title": "Clear Street Takes Tokenized Margin for CME Futures",
           "imageUrl": null
         }
       ]
