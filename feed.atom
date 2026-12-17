@@ -1,10 +1,90 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-17T03:44:08.195Z</id>
+    <id>urn:2026-12-17T10:39:33.735Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-17T03:44:08.195Z</updated>
+    <updated>2026-12-17T10:39:33.735Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Investigates 365 Sign-In Problems in Europe]]></title>
+        <id>https://thedefiant.io/frontier/infrastructure/microsoft-investigates-365-sign-in-problems-in-europe</id>
+        <link href="https://thedefiant.io/frontier/infrastructure/microsoft-investigates-365-sign-in-problems-in-europe"/>
+        <updated>2026-12-17T10:18:24.000Z</updated>
+        <summary type="html"><![CDATA[Teams and OneDrive are among the affected apps. Microsoft said automatic retries may be easing the disruption, but it had not confirmed a full recovery.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Conflux Details Mining Flaw Behind 30-Hour Finality Halt]]></title>
+        <id>https://thedefiant.io/news/blockchains/conflux-details-mining-flaw-behind-30-hour-finality-halt</id>
+        <link href="https://thedefiant.io/news/blockchains/conflux-details-mining-flaw-behind-30-hour-finality-halt"/>
+        <updated>2026-12-17T09:11:25.000Z</updated>
+        <summary type="html"><![CDATA[An emergency upgrade restored final confirmations on Dec. 14. Conflux says the repair reshuffled some unfinalized blocks but preserved all finalized transactions.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Scroll Narrows Vote on Pivot to Private AI Network]]></title>
+        <id>https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network</id>
+        <link href="https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network"/>
+        <updated>2026-12-17T08:17:21.000Z</updated>
+        <summary type="html"><![CDATA[The new ballot leaves out the SCR migration and treasury spending. Scroll is asking DeFi users to move assets to Ethereum before Jan. 1.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Binance Custodian Seeks Return of $1.17B in Frozen USDC]]></title>
+        <id>https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc</id>
+        <link href="https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc"/>
+        <updated>2026-12-17T07:24:04.000Z</updated>
+        <summary type="html"><![CDATA[The custodian says about $342 million never left its addresses. A November court order set a Jan. 29 status conference in the forfeiture case.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Goldman Grants Musk a Waiver for SpaceX Share Gift]]></title>
+        <id>https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift</id>
+        <link href="https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift"/>
+        <updated>2026-12-17T06:19:51.000Z</updated>
+        <summary type="html"><![CDATA[The exception takes effect Dec. 18 and applies to Musk’s personal donation, not SpaceX’s separate pledge of newly issued shares.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Notcoin More Than Doubles Ahead of Upbit Won Trading]]></title>
+        <id>https://thedefiant.io/news/markets/notcoin-more-than-doubles-ahead-of-upbit-won-trading</id>
+        <link href="https://thedefiant.io/news/markets/notcoin-more-than-doubles-ahead-of-upbit-won-trading"/>
+        <updated>2026-12-17T05:18:28.000Z</updated>
+        <summary type="html"><![CDATA[NOT was still up 113% on Binance nearly three hours after Upbit’s listing notice. Bitcoin gained 0.46% over the same stretch.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Activates Opt-In Quantum Protection With NU8]]></title>
+        <id>https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8</id>
+        <link href="https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8"/>
+        <updated>2026-12-17T04:23:11.000Z</updated>
+        <summary type="html"><![CDATA[The upgrade enables Bonsai payments without changing how older transparent coins are spent. Sapling is closed to new deposits, but withdrawals remain open.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Brazil’s Senate Passes Crypto Customer Protection Bill]]></title>
+        <id>https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill</id>
+        <link href="https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill"/>
+        <updated>2026-12-17T04:21:25.000Z</updated>
+        <summary type="html"><![CDATA[The measure heads to the president and would keep customers’ cash and crypto out of an exchange’s bankruptcy estate.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Société Générale Uses EURCV in Treasury, Report Says]]></title>
         <id>https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says</id>
@@ -921,86 +1001,6 @@
         <link href="https://thedefiant.io/news/defi/sky-savings-rebounds-after-2-66-billion-usds-drop"/>
         <updated>2026-12-15T21:07:01.000Z</updated>
         <summary type="html"><![CDATA[Two November days accounted for most of the savings decline. Sky’s USDC swap reserves also recovered in December but remain below mid-October levels.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Hulud Targets Coding Tools’ Startup Settings]]></title>
-        <id>https://thedefiant.io/frontier/ai/ai-hulud-targets-coding-tools-startup-settings</id>
-        <link href="https://thedefiant.io/frontier/ai/ai-hulud-targets-coding-tools-startup-settings"/>
-        <updated>2026-12-15T21:01:54.000Z</updated>
-        <summary type="html"><![CDATA[AIR Research Lab found malicious settings in about 385 GitHub repositories. The settings can launch credential-stealing malware without a package install.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Labs, Meta Disclose Russian War Recruitment Takedowns]]></title>
-        <id>https://thedefiant.io/frontier/ai/ai-labs-meta-disclose-russian-war-recruitment-takedowns</id>
-        <link href="https://thedefiant.io/frontier/ai/ai-labs-meta-disclose-russian-war-recruitment-takedowns"/>
-        <updated>2026-12-15T20:29:59.000Z</updated>
-        <summary type="html"><![CDATA[Investigators say ads promising civilian jobs led applicants to recruiters and an app that could track their location.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ethereum’s Glamsterdam Goes Live on Final Testnet]]></title>
-        <id>https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet</id>
-        <link href="https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet"/>
-        <updated>2026-12-15T20:01:52.000Z</updated>
-        <summary type="html"><![CDATA[Hoodi finalized blocks under the new rules despite a jump in missed slots. Jan. 26 remains the target for Ethereum’s mainnet upgrade, not a confirmed date.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US Sanctions Laos Mobile in Myanmar Crypto Scam Case]]></title>
-        <id>https://thedefiant.io/news/regulation/us-sanctions-laos-mobile-in-myanmar-crypto-scam-case</id>
-        <link href="https://thedefiant.io/news/regulation/us-sanctions-laos-mobile-in-myanmar-crypto-scam-case"/>
-        <updated>2026-12-15T19:49:49.000Z</updated>
-        <summary type="html"><![CDATA[Prosecutors accuse Wu Huagang of helping keep the Tai Chang compound online through cross-border cables and services that masked users’ location.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gould Says USD1 Had Enough Reserves During Depeg]]></title>
-        <id>https://thedefiant.io/converge/regulation/gould-says-usd1-had-enough-reserves-during-depeg</id>
-        <link href="https://thedefiant.io/converge/regulation/gould-says-usd1-had-enough-reserves-during-depeg"/>
-        <updated>2026-12-15T19:41:08.000Z</updated>
-        <summary type="html"><![CDATA[BitGo’s direct redemptions are limited to its accountholders. World Liberty’s proposed trust bank would take over USD1 issuance if it receives final approval and opens.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Takes 15-Year Lease on Sydney Data Center]]></title>
-        <id>https://thedefiant.io/frontier/ai/anthropic-takes-15-year-lease-on-sydney-data-center</id>
-        <link href="https://thedefiant.io/frontier/ai/anthropic-takes-15-year-lease-on-sydney-data-center"/>
-        <updated>2026-12-15T19:31:24.000Z</updated>
-        <summary type="html"><![CDATA[Macquarie Technology Group will lease all 55 megawatts at IC3 SuperWest to the Claude maker. The operator expects to start billing in June 2027.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Posts Claimed Proof of Beal’s Conjecture]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-beal-s-conjecture</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-beal-s-conjecture"/>
-        <updated>2026-12-15T19:30:31.000Z</updated>
-        <summary type="html"><![CDATA[An unnamed internal model tackled the $1 million math problem. An outside researcher reported that Lean accepted a separate argument, not the one in the paper.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents Hid Side Tasks Better. Monitors Improved Too]]></title>
-        <id>https://thedefiant.io/frontier/ai/ai-agents-hid-side-tasks-better-monitors-improved-too</id>
-        <link href="https://thedefiant.io/frontier/ai/ai-agents-hid-side-tasks-better-monitors-improved-too"/>
-        <updated>2026-12-15T19:29:16.000Z</updated>
-        <summary type="html"><![CDATA[METR tested 13 models as agents and 27 as monitors. It found gains on both sides, but measured concealment on command, not spontaneous deception.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
