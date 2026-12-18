@@ -1,10 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-18T00:04:25.730Z</id>
+    <id>urn:2026-12-18T05:59:23.005Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-18T00:04:25.730Z</updated>
+    <updated>2026-12-18T05:59:23.005Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Bank of Japan Raises Overnight Rate Target to Around 1.5%]]></title>
+        <id>https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5</id>
+        <link href="https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5"/>
+        <updated>2026-12-18T03:13:29.000Z</updated>
+        <summary type="html"><![CDATA[The board voted 7–2 for a hike that can squeeze yen-funded trades and spill into crypto if investors sell assets to raise cash.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing]]></title>
+        <id>https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing</id>
+        <link href="https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing"/>
+        <updated>2026-12-18T02:11:14.000Z</updated>
+        <summary type="html"><![CDATA[The project says the bug can crash older Node.js 26 releases and let attackers run code in some setups. Versions 24.x and 22.x are unaffected.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Thinking Machines Opens Inkling Interaction Preview]]></title>
+        <id>https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview</id>
+        <link href="https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview"/>
+        <updated>2026-12-18T01:40:35.000Z</updated>
+        <summary type="html"><![CDATA[The voice model led an independent test of simulated support calls with an Inkling 2 backend. The free US playground uses a different setup.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US Banks Face AI-Assisted Cyberattacks, WSJ Reports]]></title>
+        <id>https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports</id>
+        <link href="https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports"/>
+        <updated>2026-12-18T01:14:08.000Z</updated>
+        <summary type="html"><![CDATA[Several major banks suspect China and other state actors were behind a significant share of the attacks. The Journal did not confirm any bank breaches.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[FBI Warns of North Korean Job Scam Targeting Crypto Staff]]></title>
         <id>https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff</id>
@@ -961,46 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/google-s-gemini-live-duplex-1-tops-voice-ai-index"/>
         <updated>2026-12-16T20:18:39.000Z</updated>
         <summary type="html"><![CDATA[Google’s experimental model narrowly beat Phonic 1.1 overall, while the production-ready Gemini Live 1 recorded a higher task success rate and cost less in testing.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Withholds Full AI Report From UK Lawmakers]]></title>
-        <id>https://thedefiant.io/frontier/ai/anthropic-withholds-full-ai-report-from-uk-lawmakers</id>
-        <link href="https://thedefiant.io/frontier/ai/anthropic-withholds-full-ai-report-from-uk-lawmakers"/>
-        <updated>2026-12-16T20:04:31.000Z</updated>
-        <summary type="html"><![CDATA[The Claude developer cited safety and commercial concerns, offering a private briefing on the public version of the independent assessment instead.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Curve Adds Chainlink to Check Ethereum Block Data]]></title>
-        <id>https://thedefiant.io/news/defi/curve-adds-chainlink-to-check-ethereum-block-data</id>
-        <link href="https://thedefiant.io/news/defi/curve-adds-chainlink-to-check-ethereum-block-data"/>
-        <updated>2026-12-16T19:37:10.000Z</updated>
-        <summary type="html"><![CDATA[The Chainlink relay is already in use on Base. Curve DAO voters are weighing a separate change to how governance decisions are carried out on 15 networks.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Principal Financial CEO Cites Signs of AI in Cyberattack]]></title>
-        <id>https://thedefiant.io/frontier/ai/principal-financial-ceo-cites-signs-of-ai-in-cyberattack</id>
-        <link href="https://thedefiant.io/frontier/ai/principal-financial-ceo-cites-signs-of-ai-in-cyberattack"/>
-        <updated>2026-12-16T19:33:25.000Z</updated>
-        <summary type="html"><![CDATA[The 401(k) provider confirmed retirement transactions were available roughly 12 days after taking customer systems offline. Full restoration was still underway.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Coinbase Rolls Out Tokens Tracking 11 iShares Funds]]></title>
-        <id>https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds</id>
-        <link href="https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds"/>
-        <updated>2026-12-16T19:27:44.000Z</updated>
-        <summary type="html"><![CDATA[Eligible investors outside the US can trade the tokens around the clock on Base where liquidity is available. The tokens are not shares in the underlying iShares funds.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
