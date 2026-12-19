@@ -6,6 +6,16 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+          "author": "The Defiant",
+          "description": "Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027.",
+          "link": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+          "publishedOn": "2026-12-19T20:43:42.000Z",
+          "wordCount": null,
+          "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
           "author": "The Defiant",
           "description": "The proposed deal would double the power reserved for TeraWulf’s Muskie AI campus and fund winter credits for Kentucky Power households over 10 years.",
@@ -993,16 +1003,6 @@
           "publishedOn": "2026-12-17T18:46:46.000Z",
           "wordCount": null,
           "title": "Colorado Judge Drops USDT Freeze Requirement for Tether",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models",
-          "author": "The Defiant",
-          "description": "Both previews handle up to 1 million tokens of context. Nano’s standard per-token rates on Mistral’s API are half of Flash’s, and some businesses need a separate license to self-host.",
-          "link": "https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models",
-          "publishedOn": "2026-12-17T18:42:18.000Z",
-          "wordCount": null,
-          "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
           "imageUrl": null
         }
       ]

@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-19T19:58:58.115Z</id>
+    <id>urn:2026-12-19T22:45:53.090Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-19T19:58:58.115Z</updated>
+    <updated>2026-12-19T22:45:53.090Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Canton Network Activates Post-Quantum Signing on Mainnet]]></title>
+        <id>https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet</id>
+        <link href="https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet"/>
+        <updated>2026-12-19T20:43:42.000Z</updated>
+        <summary type="html"><![CDATA[Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[TeraWulf Offers $100M in Kentucky Power Bill Credits]]></title>
         <id>https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits</id>
@@ -991,16 +1001,6 @@
         <link href="https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether"/>
         <updated>2026-12-17T18:46:46.000Z</updated>
         <summary type="html"><![CDATA[The judge found that the plaintiffs had not shown the court could compel the USDT issuer to act. The original order targeted an estimated $526 million across USDT and USDC.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mistral 5 Debuts With Open-Weight Nano and Flash Models]]></title>
-        <id>https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models</id>
-        <link href="https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models"/>
-        <updated>2026-12-17T18:42:18.000Z</updated>
-        <summary type="html"><![CDATA[Both previews handle up to 1 million tokens of context. Nano’s standard per-token rates on Mistral’s API are half of Flash’s, and some businesses need a separate license to self-host.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
