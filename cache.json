@@ -6,6 +6,56 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+          "author": "The Defiant",
+          "description": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.",
+          "link": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+          "publishedOn": "2026-12-19T05:19:14.000Z",
+          "wordCount": null,
+          "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+          "author": "The Defiant",
+          "description": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
+          "link": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+          "publishedOn": "2026-12-19T05:16:54.000Z",
+          "wordCount": null,
+          "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+          "author": "The Defiant",
+          "description": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.",
+          "link": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+          "publishedOn": "2026-12-19T04:20:36.000Z",
+          "wordCount": null,
+          "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+          "author": "The Defiant",
+          "description": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the same limits.",
+          "link": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+          "publishedOn": "2026-12-19T02:15:26.000Z",
+          "wordCount": null,
+          "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+          "author": "The Defiant",
+          "description": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE.",
+          "link": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+          "publishedOn": "2026-12-19T01:21:19.000Z",
+          "wordCount": null,
+          "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
           "author": "The Defiant",
           "description": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name.",
@@ -953,56 +1003,6 @@
           "publishedOn": "2026-12-17T18:15:28.000Z",
           "wordCount": null,
           "title": "Meta Opens Muse’s Realtime Voice Model to Developers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/perplexity-cli-matches-copilot-fusion-s-rounded-score-of-60",
-          "author": "The Defiant",
-          "description": "Artificial Analysis estimated an average API token cost of $10.92 per benchmark task for Perplexity CLI, about 2.6 times GitHub Copilot Fusion Max’s $4.13.",
-          "link": "https://thedefiant.io/frontier/ai/perplexity-cli-matches-copilot-fusion-s-rounded-score-of-60",
-          "publishedOn": "2026-12-17T18:09:22.000Z",
-          "wordCount": null,
-          "title": "Perplexity CLI Matches Copilot Fusion’s Rounded Score of 60",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/technology/oracle-patches-critical-flaw-in-its-database-server",
-          "author": "The Defiant",
-          "description": "NHS England says exploitation is likely and urges operators to patch vulnerable systems within 72 hours.",
-          "link": "https://thedefiant.io/frontier/technology/oracle-patches-critical-flaw-in-its-database-server",
-          "publishedOn": "2026-12-17T17:48:55.000Z",
-          "wordCount": null,
-          "title": "Oracle Patches Critical Flaw in Its Database Server",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas",
-          "author": "The Defiant",
-          "description": "Anthropic says the program could provide up to $100 million. An initial award includes $120,000 in cash and, where available, $100,000 in Claude credits.",
-          "link": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas",
-          "publishedOn": "2026-12-17T17:30:20.000Z",
-          "wordCount": null,
-          "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds",
-          "author": "The Defiant",
-          "description": "ETHBEAT found that control of app delivery alone gave third parties that power in seven cases. A separate BN254 warning shows why the power to upgrade a privacy pool matters, too.",
-          "link": "https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds",
-          "publishedOn": "2026-12-17T17:16:06.000Z",
-          "wordCount": null,
-          "title": "Review: 11 Privacy Tools Give Others Instant Power Over Funds",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift",
-          "author": "The Defiant",
-          "description": "The plan would end staking rewards paid with newly minted EIGEN and burn nearly 60 million tokens held by EigenLayer’s Incentives Committee.",
-          "link": "https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift",
-          "publishedOn": "2026-12-17T17:16:04.000Z",
-          "wordCount": null,
-          "title": "Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift",
           "imageUrl": null
         }
       ]
