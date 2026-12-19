@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-19T05:50:39.333Z</id>
+    <id>urn:2026-12-19T11:09:21.178Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-19T05:50:39.333Z</updated>
+    <updated>2026-12-19T11:09:21.178Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Panoptic Halts V2 Options Markets After Funds Drained]]></title>
+        <id>https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained</id>
+        <link href="https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained"/>
+        <updated>2026-12-19T08:55:43.000Z</updated>
+        <summary type="html"><![CDATA[Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[3Jane Turns to Auctions as Re Works to Reopen Redemptions]]></title>
         <id>https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions</id>
@@ -991,16 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/lovable-adds-native-iphone-and-android-app-building"/>
         <updated>2026-12-17T18:23:21.000Z</updated>
         <summary type="html"><![CDATA[The beta can send an iPhone app to Apple for review, but Android developers must upload their builds to Google Play themselves.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta Opens Muse’s Realtime Voice Model to Developers]]></title>
-        <id>https://thedefiant.io/frontier/ai/meta-opens-muse-s-realtime-voice-model-to-developers</id>
-        <link href="https://thedefiant.io/frontier/ai/meta-opens-muse-s-realtime-voice-model-to-developers"/>
-        <updated>2026-12-17T18:15:28.000Z</updated>
-        <summary type="html"><![CDATA[The API costs two cents per connected minute, including silence, and can keep a conversation going while another model or an app’s own agent handles a request.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
