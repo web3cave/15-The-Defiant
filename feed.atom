@@ -1,10 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-20T18:00:36.346Z</id>
+    <id>urn:2026-12-20T21:59:01.938Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-20T18:00:36.346Z</updated>
+    <updated>2026-12-20T21:59:01.938Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Blockaid Flags DexFi Vault Exploit Across Three Chains]]></title>
+        <id>https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains</id>
+        <link href="https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains"/>
+        <updated>2026-12-20T21:16:50.000Z</updated>
+        <summary type="html"><![CDATA[A Base transaction confirms liquidity was withdrawn to an address flagged by Blockaid, which estimated about $1.2 million or more had been taken across the three networks.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MYTH Vault Loses 777,349 USDT in BNB Chain Attack]]></title>
+        <id>https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack</id>
+        <link href="https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack"/>
+        <updated>2026-12-20T18:44:14.000Z</updated>
+        <summary type="html"><![CDATA[The flagged address kept about 75,679 USDT after repaying a flash loan. Most of the vault’s stablecoin outflow ended up in a PancakeSwap pool.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Court Backs Allman as Ondo CEO; De Bode Stays for Now]]></title>
+        <id>https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now</id>
+        <link href="https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now"/>
+        <updated>2026-12-20T18:18:55.000Z</updated>
+        <summary type="html"><![CDATA[A Delaware court upheld the appointment of the late founder’s mother, but a September order leaves Ian De Bode in charge of day-to-day operations.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Hyperliquid Tests Post-Quantum Signatures on HyperCore]]></title>
         <id>https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore</id>
@@ -971,36 +1001,6 @@
         <link href="https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire"/>
         <updated>2026-12-17T22:38:07.000Z</updated>
         <summary type="html"><![CDATA[The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Block to Pay $764.4 Million in Cash App Case After Credits]]></title>
-        <id>https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits</id>
-        <link href="https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits"/>
-        <updated>2026-12-17T22:03:19.000Z</updated>
-        <summary type="html"><![CDATA[The Justice Department agreed to defer prosecution for three years under a deal that requires Block to strengthen Cash App’s anti-money laundering controls and report on them annually.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings]]></title>
-        <id>https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings</id>
-        <link href="https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings"/>
-        <updated>2026-12-17T21:24:52.000Z</updated>
-        <summary type="html"><![CDATA[A nonexclusive technology license can count as part of an asset acquisition when key employees move with it, the US antitrust agencies said.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Micron Trims First-Half Capex Plan to About $24 Billion]]></title>
-        <id>https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion</id>
-        <link href="https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion"/>
-        <updated>2026-12-17T21:21:15.000Z</updated>
-        <summary type="html"><![CDATA[The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
