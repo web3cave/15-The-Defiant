@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-20T13:53:08.297Z</id>
+    <id>urn:2026-12-20T18:00:36.346Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-20T13:53:08.297Z</updated>
+    <updated>2026-12-20T18:00:36.346Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Hyperliquid Tests Post-Quantum Signatures on HyperCore]]></title>
+        <id>https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore</id>
+        <link href="https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore"/>
+        <updated>2026-12-20T16:58:36.000Z</updated>
+        <summary type="html"><![CDATA[Testers can add a second key to an existing address and use both keys to sign orders and transfers. Mainnet signing stays unchanged.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Senate Passes Bill to Tighten AI Chip Exports to China]]></title>
+        <id>https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china</id>
+        <link href="https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china"/>
+        <updated>2026-12-20T14:50:36.000Z</updated>
+        <summary type="html"><![CDATA[The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Metaplanet Delays Capital Vote After Missing Quorum]]></title>
         <id>https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum</id>
@@ -981,26 +1001,6 @@
         <link href="https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion"/>
         <updated>2026-12-17T21:21:15.000Z</updated>
         <summary type="html"><![CDATA[The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Micron Adds $36 Billion to Its Stock Buyback Program]]></title>
-        <id>https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program</id>
-        <link href="https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program"/>
-        <updated>2026-12-17T21:17:45.000Z</updated>
-        <summary type="html"><![CDATA[The memory chipmaker said it had about $52 billion left for future buybacks after repurchasing roughly $19 billion of stock since Dec. 9.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aave Launches Tool to Move Deposits and Loans to V4]]></title>
-        <id>https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4</id>
-        <link href="https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4"/>
-        <updated>2026-12-17T21:17:27.000Z</updated>
-        <summary type="html"><![CDATA[Borrowers can move part of a position without changing its mix of collateral and debt, and preview their new rate and liquidation risk before signing.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
