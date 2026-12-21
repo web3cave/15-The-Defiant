@@ -1,10 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-20T21:59:01.938Z</id>
+    <id>urn:2026-12-21T00:54:14.700Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-20T21:59:01.938Z</updated>
+    <updated>2026-12-21T00:54:14.700Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[What Galaxy’s 1,211 BTC Estimate Says About Ledger]]></title>
+        <id>https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger</id>
+        <link href="https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger"/>
+        <updated>2026-12-20T23:17:15.000Z</updated>
+        <summary type="html"><![CDATA[Galaxy’s screen did not identify which wallets signed. Ledger says affected Taproot users should update their Bitcoin app before moving funds.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zelle’s Solana Demo Previewed Cross-Border Payments]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments"/>
+        <updated>2026-12-20T22:53:49.000Z</updated>
+        <summary type="html"><![CDATA[The payments network chose Solana for its cross-border stablecoin and showed how it could keep payment amounts private. It has not announced a launch date for the Solana-based service.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold]]></title>
+        <id>https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold</id>
+        <link href="https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold"/>
+        <updated>2026-12-20T22:42:17.000Z</updated>
+        <summary type="html"><![CDATA[The upgrade could take effect as early as Dec. 31 if validator support holds. A separate fix to prevent payments from increasing balances in tokens recipients aren’t authorized to hold was moved to a later amendment.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Blockaid Flags DexFi Vault Exploit Across Three Chains]]></title>
         <id>https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains</id>
@@ -971,36 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview"/>
         <updated>2026-12-18T01:40:35.000Z</updated>
         <summary type="html"><![CDATA[The voice model led an independent test of simulated support calls with an Inkling 2 backend. The free US playground uses a different setup.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US Banks Face AI-Assisted Cyberattacks, WSJ Reports]]></title>
-        <id>https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports</id>
-        <link href="https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports"/>
-        <updated>2026-12-18T01:14:08.000Z</updated>
-        <summary type="html"><![CDATA[Several major banks suspect China and other state actors were behind a significant share of the attacks. The Journal did not confirm any bank breaches.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FBI Warns of North Korean Job Scam Targeting Crypto Staff]]></title>
-        <id>https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff</id>
-        <link href="https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff"/>
-        <updated>2026-12-17T23:46:29.000Z</updated>
-        <summary type="html"><![CDATA[The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin’s Waystone Proposal Drops the P-521 Tripwire]]></title>
-        <id>https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire</id>
-        <link href="https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire"/>
-        <updated>2026-12-17T22:38:07.000Z</updated>
-        <summary type="html"><![CDATA[The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
