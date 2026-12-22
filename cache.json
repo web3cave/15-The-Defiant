@@ -6,6 +6,66 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+          "author": "The Defiant",
+          "description": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data.",
+          "link": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+          "publishedOn": "2026-12-22T03:48:38.000Z",
+          "wordCount": null,
+          "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
+          "author": "The Defiant",
+          "description": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
+          "publishedOn": "2026-12-22T03:01:49.000Z",
+          "wordCount": null,
+          "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+          "author": "The Defiant",
+          "description": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full cost per task is unknown.",
+          "link": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+          "publishedOn": "2026-12-22T02:53:54.000Z",
+          "wordCount": null,
+          "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
+          "author": "The Defiant",
+          "description": "Gov. Laura Kelly called the attack ‘AI-driven.’ A separate executive order lets the state backdate unemployment claims that residents could not file during the outage.",
+          "link": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
+          "publishedOn": "2026-12-22T01:08:31.000Z",
+          "wordCount": null,
+          "title": "Kansas Declares Disaster After Unemployment System Hack",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
+          "author": "The Defiant",
+          "description": "A Commerce Department draft targeting remote access to US data centers is under White House review. November’s rule already covers certain advanced-chip transactions worldwide.",
+          "link": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
+          "publishedOn": "2026-12-22T00:52:05.000Z",
+          "wordCount": null,
+          "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+          "author": "The Defiant",
+          "description": "A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest.",
+          "link": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+          "publishedOn": "2026-12-21T23:30:02.000Z",
+          "wordCount": null,
+          "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
           "author": "The Defiant",
           "description": "The opt-in upgrade lets users replace the key that authorizes transactions without moving funds or changing their address.",
@@ -278,11 +338,11 @@
         {
           "id": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-9-on-first-day-in-nasdaq-100",
           "author": "The Defiant",
-          "description": "The Claude maker gave back part of last week’s 27.5% gain while its new benchmark slipped just 0.17% in early trading.",
+          "description": "The Claude maker gave back part of last week’s 27.5% gain, while its new benchmark closed up 0.26%.",
           "link": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-9-on-first-day-in-nasdaq-100",
           "publishedOn": "2026-12-21T15:01:31.000Z",
           "wordCount": null,
-          "title": "Anthropic Shares Slide 9% on First Day in Nasdaq-100",
+          "title": "Anthropic Closes Down 4.24% on First Day in Nasdaq-100",
           "imageUrl": null
         },
         {
@@ -292,7 +352,7 @@
           "link": "https://thedefiant.io/frontier/regulation/warren-urges-doj-to-scrutinize-nvidia-s-hugging-face-deal",
           "publishedOn": "2026-12-21T14:51:05.000Z",
           "wordCount": null,
-          "title": "Warren Urges DOJ to Scrutinize Nvidia’s Hugging Face Deal",
+          "title": "Four Senators Seek DOJ Review of Nvidia’s Hugging Face Deal",
           "imageUrl": null
         },
         {
@@ -943,66 +1003,6 @@
           "publishedOn": "2026-12-19T00:48:48.000Z",
           "wordCount": null,
           "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
-          "author": "The Defiant",
-          "description": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a petition urging colleagues to stop working with him.",
-          "link": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
-          "publishedOn": "2026-12-19T00:40:13.000Z",
-          "wordCount": null,
-          "title": "Alpöge Says Claude Interrupted Riemann Proof Cleanup",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
-          "author": "The Defiant",
-          "description": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.",
-          "link": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
-          "publishedOn": "2026-12-18T23:46:53.000Z",
-          "wordCount": null,
-          "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
-          "author": "The Defiant",
-          "description": "Instructors were asked to be ready to teach and grade exams without digital tools until at least February, Bloomberg reported.",
-          "link": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
-          "publishedOn": "2026-12-18T23:19:39.000Z",
-          "wordCount": null,
-          "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
-          "author": "The Defiant",
-          "description": "Jurors acquitted Gannon Ken Van Dyke on four counts, including three that relied on treating his bets as swaps under federal commodities law.",
-          "link": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
-          "publishedOn": "2026-12-18T23:01:21.000Z",
-          "wordCount": null,
-          "title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
-          "author": "The Defiant",
-          "description": "The exchange says customers can move shares both ways without fees, but its brokerage guide documents only transfers in. Eligible holdings can back crypto trades and dollar loans.",
-          "link": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
-          "publishedOn": "2026-12-18T22:48:40.000Z",
-          "wordCount": null,
-          "title": "Backpack Touts Stock Transfers for Crypto Margin",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
-          "author": "The Defiant",
-          "description": "Shares of the Claude maker rose 12.78% Friday, three days after some pre-IPO holders became eligible to sell and ahead of its Nasdaq-100 debut.",
-          "link": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
-          "publishedOn": "2026-12-18T21:53:44.000Z",
-          "wordCount": null,
-          "title": "Anthropic Shares Jump 12.78% to Close at Record $155.07",
           "imageUrl": null
         }
       ]
