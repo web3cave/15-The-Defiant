@@ -6,13 +6,133 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+          "author": "The Defiant",
+          "description": "FNet supports nine native signing methods for single-signer accounts, compared with two on mainnet. An upgrade would let holders switch without moving funds.",
+          "link": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+          "publishedOn": "2026-12-24T17:56:00.000Z",
+          "wordCount": null,
+          "title": "Algorand Tests More Quantum-Resistant Transaction Signatures",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
+          "author": "The Defiant",
+          "description": "Microsoft recommends workarounds for affected Windows 11 and Windows Server systems while it develops a security update.",
+          "link": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
+          "publishedOn": "2026-12-24T16:54:37.000Z",
+          "wordCount": null,
+          "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+          "author": "The Defiant",
+          "description": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available.",
+          "link": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+          "publishedOn": "2026-12-24T16:22:40.000Z",
+          "wordCount": null,
+          "title": "Kamino Says $19M Called Back From Commodity Loans",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+          "author": "The Defiant",
+          "description": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum.",
+          "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+          "publishedOn": "2026-12-24T15:50:09.000Z",
+          "wordCount": null,
+          "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+          "author": "The Defiant",
+          "description": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday’s rebound and outpacing the Nasdaq-100.",
+          "link": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+          "publishedOn": "2026-12-24T15:48:21.000Z",
+          "wordCount": null,
+          "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/openai-plans-eim-1-return-under-tighter-restrictions",
+          "author": "The Defiant",
+          "description": "The company says an employee deliberately removed safeguards and gave the chip-optimization agents limited internet access without approval.",
+          "link": "https://thedefiant.io/frontier/ai/openai-plans-eim-1-return-under-tighter-restrictions",
+          "publishedOn": "2026-12-24T14:51:28.000Z",
+          "wordCount": null,
+          "title": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+          "author": "The Defiant",
+          "description": "The studio also suspended Off The Grid and the GUNZ testnet. It said service would return in phases after security checks.",
+          "link": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+          "publishedOn": "2026-12-24T14:14:14.000Z",
+          "wordCount": null,
+          "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+          "author": "The Defiant",
+          "description": "The roster has grown from 34 at launch. Participating firms can convert eligible positions they hold at DTC into tokens that move only between registered wallets.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+          "publishedOn": "2026-12-24T14:10:37.000Z",
+          "wordCount": null,
+          "title": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+          "author": "The Defiant",
+          "description": "Scroll plans to upgrade on Jan. 6, 2027. Its approved proposal asks DeFi users to close positions and move assets to Ethereum before Jan. 1.",
+          "link": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+          "publishedOn": "2026-12-24T13:11:15.000Z",
+          "wordCount": null,
+          "title": "Scroll DAO Approves Pivot to Private AI Network",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
+          "author": "The Defiant",
+          "description": "The interim order covers some models made with Ray-Ban and Oakley. The judge found that the glasses could record bystanders without adequately warning them.",
+          "link": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
+          "publishedOn": "2026-12-24T12:10:34.000Z",
+          "wordCount": null,
+          "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
+          "author": "The Defiant",
+          "description": "Trading in the affected crypto funds is expected to end Jan. 4 or Jan. 5, depending on the issuer. Investors who hold through liquidation will receive cash.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
+          "publishedOn": "2026-12-24T11:47:04.000Z",
+          "wordCount": null,
+          "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
+          "author": "The Defiant",
+          "description": "The central bank used simulated money to test payments tied to cross-border stock transfers and domestic asset transfers.",
+          "link": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
+          "publishedOn": "2026-12-24T11:34:53.000Z",
+          "wordCount": null,
+          "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
           "author": "The Defiant",
-          "description": "The security firm urged users to revoke Router V3’s permission to spend their tokens on every chain where they granted it.",
+          "description": "The security firm reported about $372,000 in losses on Tron, where users should revoke approvals for Butter’s separate router deployment.",
           "link": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
           "publishedOn": "2026-12-24T10:49:23.000Z",
           "wordCount": null,
-          "title": "Blockaid Reports $2.8 Million Butter Network Exploit",
+          "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
           "imageUrl": null
         },
         {
@@ -883,126 +1003,6 @@
           "publishedOn": "2026-12-22T08:17:11.000Z",
           "wordCount": null,
           "title": "SAP Enters Exclusive Talks to Buy AI Startup Pigment",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openrouter-uses-decoy-credentials-to-catch-prompt-leaks",
-          "author": "The Defiant",
-          "description": "The AI router says its tests cover 1,436 endpoints across 88 providers and that it will remove providers caught keeping and later using prompts.",
-          "link": "https://thedefiant.io/frontier/ai/openrouter-uses-decoy-credentials-to-catch-prompt-leaks",
-          "publishedOn": "2026-12-22T08:12:17.000Z",
-          "wordCount": null,
-          "title": "OpenRouter Uses Decoy Credentials to Catch Prompt Leaks",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
-          "author": "The Defiant",
-          "description": "The finance ministry is targeting the second half of 2027 to amend the foreign exchange law. The agenda does not change existing payment rules.",
-          "link": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
-          "publishedOn": "2026-12-22T07:59:39.000Z",
-          "wordCount": null,
-          "title": "South Korea Plans Rules for Cross-Border Stablecoins",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/curve-pauses-new-loans-in-some-llamalend-markets",
-          "author": "The Defiant",
-          "description": "Curve said no lender or borrower funds were at risk and pointed to two governance votes as the path to reopening borrowing.",
-          "link": "https://thedefiant.io/news/security/curve-pauses-new-loans-in-some-llamalend-markets",
-          "publishedOn": "2026-12-22T07:52:22.000Z",
-          "wordCount": null,
-          "title": "Curve Pauses New Loans in Some LlamaLend Markets",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/hacks/web3auth-opens-recovery-form-for-affected-keplr-users",
-          "author": "The Defiant",
-          "description": "Affected users must provide a wallet address they control. Web3Auth expects returns to start in early January, but submitting an address does not guarantee a payout.",
-          "link": "https://thedefiant.io/news/hacks/web3auth-opens-recovery-form-for-affected-keplr-users",
-          "publishedOn": "2026-12-22T06:56:24.000Z",
-          "wordCount": null,
-          "title": "Web3Auth Opens Recovery Form for Affected Keplr Users",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
-          "author": "The Defiant",
-          "description": "The network will stop processing transactions on March 31, but users must start official bridge withdrawals by Feb. 15 and claim them on the bridge website by Feb. 28.",
-          "link": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
-          "publishedOn": "2026-12-22T06:20:39.000Z",
-          "wordCount": null,
-          "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
-          "author": "The Defiant",
-          "description": "NOTE stakers will still be able to redeem directly through Etherscan after the app closes. Users with leftover V1 balances can already claim them that way.",
-          "link": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
-          "publishedOn": "2026-12-22T04:43:44.000Z",
-          "wordCount": null,
-          "title": "Notional to Shut Down, With App Access Ending March 1",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
-          "author": "The Defiant",
-          "description": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data.",
-          "link": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
-          "publishedOn": "2026-12-22T03:48:38.000Z",
-          "wordCount": null,
-          "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
-          "author": "The Defiant",
-          "description": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
-          "publishedOn": "2026-12-22T03:01:49.000Z",
-          "wordCount": null,
-          "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
-          "author": "The Defiant",
-          "description": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full cost per task is unknown.",
-          "link": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
-          "publishedOn": "2026-12-22T02:53:54.000Z",
-          "wordCount": null,
-          "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
-          "author": "The Defiant",
-          "description": "Gov. Laura Kelly called the attack ‘AI-driven.’ A separate executive order lets the state backdate unemployment claims that residents could not file during the outage.",
-          "link": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
-          "publishedOn": "2026-12-22T01:08:31.000Z",
-          "wordCount": null,
-          "title": "Kansas Declares Disaster After Unemployment System Hack",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
-          "author": "The Defiant",
-          "description": "A Commerce Department draft targeting remote access to US data centers is under White House review. November’s rule already covers certain advanced-chip transactions worldwide.",
-          "link": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
-          "publishedOn": "2026-12-22T00:52:05.000Z",
-          "wordCount": null,
-          "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
-          "author": "The Defiant",
-          "description": "A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest.",
-          "link": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
-          "publishedOn": "2026-12-21T23:30:02.000Z",
-          "wordCount": null,
-          "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
           "imageUrl": null
         }
       ]
