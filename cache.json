@@ -6,6 +6,96 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+          "author": "The Defiant",
+          "description": "Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires.",
+          "link": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+          "publishedOn": "2027-01-02T00:00:06.000Z",
+          "wordCount": null,
+          "title": "ENSv2 Handles New .eth Registrations on Ethereum",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+          "author": "The Defiant",
+          "description": "Relay paused transfers on all supported chains Friday and restored service on most by the afternoon. Binance Wallet suspended its Relay route.",
+          "link": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+          "publishedOn": "2027-01-01T23:41:13.000Z",
+          "wordCount": null,
+          "title": "Relay Bridge Estimates $12 Million Loss in Security Incident",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+          "author": "The Defiant",
+          "description": "The cross-chain service said most of the loss came from funds used to fill swaps. It restored service on all but three networks Friday.",
+          "link": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+          "publishedOn": "2027-01-01T23:35:31.000Z",
+          "wordCount": null,
+          "title": "Relay Puts Losses at About $12 Million After Bridge Incident",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+          "author": "The Defiant",
+          "description": "Liquidation tracker Undertow reported $35.3 million in forced closures of bitcoin positions on Binance and Bybit in 15 minutes, nearly all of them bets on higher prices by dollar value.",
+          "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+          "publishedOn": "2027-01-01T21:31:24.000Z",
+          "wordCount": null,
+          "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
+          "author": "The Defiant",
+          "description": "The AI recorder maker is emailing customers in stages and expects to provide file details in its app to customers whose workspaces were affected.",
+          "link": "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
+          "publishedOn": "2027-01-01T21:21:33.000Z",
+          "wordCount": null,
+          "title": "Plaud Says Intruder Accessed Customer Voice Recordings",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
+          "author": "The Defiant",
+          "description": "The funds saw $7.29 billion in net outflows in 2026 after taking in more than $56 billion in their first two years.",
+          "link": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
+          "publishedOn": "2027-01-01T20:51:10.000Z",
+          "wordCount": null,
+          "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+          "author": "The Defiant",
+          "description": "Banks and nonbank payment providers must monitor for suspicious activity tied to overseas gambling and restrict or suspend services when the risk warrants it.",
+          "link": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+          "publishedOn": "2027-01-01T20:21:24.000Z",
+          "wordCount": null,
+          "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+          "author": "The Defiant",
+          "description": "Horizon keeps full support, while independent forks that modify Aave’s code or violate its licenses won’t get security patches from Aave DAO service providers by default.",
+          "link": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+          "publishedOn": "2027-01-01T19:26:14.000Z",
+          "wordCount": null,
+          "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+          "author": "The Defiant",
+          "description": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval.",
+          "link": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+          "publishedOn": "2027-01-01T19:14:56.000Z",
+          "wordCount": null,
+          "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/security/binance-warns-of-safari-attacks-on-unpatched-iphones",
           "author": "The Defiant",
           "description": "Apple has patched the main flaw. Researchers saw the attack tool on live websites but did not confirm any theft of login sessions.",
@@ -198,11 +288,11 @@
         {
           "id": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
           "author": "The Defiant",
-          "description": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave a tentative window for service to start returning.",
+          "description": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay warned users not to send funds to existing deposit addresses.",
           "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
           "publishedOn": "2027-01-01T08:59:11.000Z",
           "wordCount": null,
-          "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
+          "title": "Relay Restores Service on Most Chains After Suspected Exploit",
           "imageUrl": null
         },
         {
@@ -913,96 +1003,6 @@
           "publishedOn": "2026-12-31T07:18:57.000Z",
           "wordCount": null,
           "title": "Bitcoin Wallet Bither to End Support on Jan. 1",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
-          "author": "The Defiant",
-          "description": "Onchain records show the BNB Smart Chain vault was left with no MUSD or MAI to cover user withdrawals.",
-          "link": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
-          "publishedOn": "2026-12-31T07:08:27.000Z",
-          "wordCount": null,
-          "title": "SlowMist Reports $143.7K Exploit of FlashMall Trading Vault",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openssh-10-7-ships-after-a-nearly-12-week-commit-surge",
-          "author": "The Defiant",
-          "description": "Maintainers credit bug reports from the community and Anthropic’s AI scanner. They plan to release fixes more often for now.",
-          "link": "https://thedefiant.io/frontier/ai/openssh-10-7-ships-after-a-nearly-12-week-commit-surge",
-          "publishedOn": "2026-12-31T07:07:39.000Z",
-          "wordCount": null,
-          "title": "OpenSSH 10.7 Ships After a Nearly 12-Week Commit Surge",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers",
-          "author": "The Defiant",
-          "description": "On $10 million of debt per megawatt, a 1.5-percentage-point rise in borrowing costs would absorb about 40% of the gap between VanEck’s first- and second-half 2026 lease averages.",
-          "link": "https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers",
-          "publishedOn": "2026-12-31T05:34:13.000Z",
-          "wordCount": null,
-          "title": "Costlier Debt Could Squeeze AI Data Center Developers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/corallo-backs-bitcoin-draft-s-standalone-signing-option",
-          "author": "The Defiant",
-          "description": "The Dec. 30 Waystone revision would allow standalone secp256k1 signatures in a proposed new Bitcoin output type, Pay to Merkle Root. Existing output types would stay unchanged.",
-          "link": "https://thedefiant.io/news/security/corallo-backs-bitcoin-draft-s-standalone-signing-option",
-          "publishedOn": "2026-12-31T05:34:13.000Z",
-          "wordCount": null,
-          "title": "Corallo Backs Bitcoin Draft’s Standalone Signing Option",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/buidl-i-surges-on-ethereum-as-buidl-shrinks-on-solana",
-          "author": "The Defiant",
-          "description": "BlackRock’s Ethereum institutional share class rose to $1.53 billion in 30 days as the fund’s Solana pool fell by a third. The figures don’t show money moving between chains.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/buidl-i-surges-on-ethereum-as-buidl-shrinks-on-solana",
-          "publishedOn": "2026-12-31T05:24:51.000Z",
-          "wordCount": null,
-          "title": "BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/aave-v3-ethereum-s-tracked-usdc-debt-falls-29",
-          "author": "The Defiant",
-          "description": "Outstanding USDC loans also fell 14% across tracked Morpho Blue markets on Base, while total USDC in circulation slipped just 0.4%.",
-          "link": "https://thedefiant.io/news/defi/aave-v3-ethereum-s-tracked-usdc-debt-falls-29",
-          "publishedOn": "2026-12-31T05:24:11.000Z",
-          "wordCount": null,
-          "title": "Aave V3 Ethereum’s Tracked USDC Debt Falls 29%",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/telegram-s-tinyasr-beats-whisper-turbo-on-one-speech-test",
-          "author": "The Defiant",
-          "description": "Artificial Analysis ranked the on-device transcription model 68th of 72 overall. Only one entry had a higher error rate on its six-call earnings test.",
-          "link": "https://thedefiant.io/frontier/ai/telegram-s-tinyasr-beats-whisper-turbo-on-one-speech-test",
-          "publishedOn": "2026-12-31T05:16:13.000Z",
-          "wordCount": null,
-          "title": "Telegram’s TinyASR Beats Whisper Turbo on One Speech Test",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/bitcoin-jumps-7-as-ether-keeps-pace-in-year-end-rally",
-          "author": "The Defiant",
-          "description": "SOL and XRP also rose on Coinbase, but XRP was still down over the seven days to Dec. 31.",
-          "link": "https://thedefiant.io/news/markets/bitcoin-jumps-7-as-ether-keeps-pace-in-year-end-rally",
-          "publishedOn": "2026-12-31T05:08:11.000Z",
-          "wordCount": null,
-          "title": "Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal",
-          "author": "The Defiant",
-          "description": "The memory chipmaker plans to pay for deep ultraviolet scanners as they arrive, with the final delivery expected at the end of 2028.",
-          "link": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal",
-          "publishedOn": "2026-12-31T03:01:09.000Z",
-          "wordCount": null,
-          "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
           "imageUrl": null
         }
       ]
